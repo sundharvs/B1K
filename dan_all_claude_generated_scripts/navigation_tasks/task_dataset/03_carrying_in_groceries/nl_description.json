@@ -1,0 +1,18 @@
+{
+  "task_name": "Carrying In Groceries",
+  "steps": [
+    "Approach the sack1.",
+    "Open the sack1.",
+    "Grasp the beefsteak tomato from the sack1.",
+    "Approach the electric_refrigerator.",
+    "Open the electric_refrigerator.",
+    "Place the beefsteak tomato inside the electric_refrigerator.",
+    "Approach the sack1.",
+    "Open the sack1.",
+    "Grasp the carton  of  milk from the sack1.",
+    "Approach the electric_refrigerator.",
+    "Open the electric_refrigerator.",
+    "Place the carton  of  milk inside the electric_refrigerator."
+  ],
+  "description": "Approach the sack1. Open the sack1. Grasp the beefsteak tomato from the sack1. Approach the electric_refrigerator. Open the electric_refrigerator. Place the beefsteak tomato inside the electric_refrigerator. Approach the sack1. Open the sack1. Grasp the carton  of  milk from the sack1. Approach the electric_refrigerator. Open the electric_refrigerator. Place the carton  of  milk inside the electric_refrigerator."
+}

@@ -1,0 +1,22 @@
+Task: Carrying In Groceries
+================================================================================
+
+Step-by-Step Instructions:
+--------------------------------------------------------------------------------
+1. Approach the sack1.
+2. Open the sack1.
+3. Grasp the beefsteak tomato from the sack1.
+4. Approach the electric_refrigerator.
+5. Open the electric_refrigerator.
+6. Place the beefsteak tomato inside the electric_refrigerator.
+7. Approach the sack1.
+8. Open the sack1.
+9. Grasp the carton  of  milk from the sack1.
+10. Approach the electric_refrigerator.
+11. Open the electric_refrigerator.
+12. Place the carton  of  milk inside the electric_refrigerator.
+
+--------------------------------------------------------------------------------
+Full Description:
+--------------------------------------------------------------------------------
+Approach the sack1. Open the sack1. Grasp the beefsteak tomato from the sack1. Approach the electric_refrigerator. Open the electric_refrigerator. Place the beefsteak tomato inside the electric_refrigerator. Approach the sack1. Open the sack1. Grasp the carton  of  milk from the sack1. Approach the electric_refrigerator. Open the electric_refrigerator. Place the carton  of  milk inside the electric_refrigerator.

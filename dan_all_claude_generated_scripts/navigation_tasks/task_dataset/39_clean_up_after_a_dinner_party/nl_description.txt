@@ -1,0 +1,45 @@
+Task: Clean Up After A Dinner Party
+================================================================================
+
+Step-by-Step Instructions:
+--------------------------------------------------------------------------------
+1. Go to the dining_room.
+2. Approach the breakfast_table1.
+3. Open the breakfast_table1.
+4. Grasp the wine bottle from the breakfast_table1.
+5. Approach the electric_refrigerator1.
+6. Open the electric_refrigerator1.
+7. Place the wine bottle inside the electric_refrigerator1.
+8. Go to the dining_room.
+9. Approach the breakfast_table1.
+10. Open the breakfast_table1.
+11. Grasp 2 hamburgers from the breakfast_table1.
+12. Approach the tupperware.
+13. Open the tupperware.
+14. Place the 2 hamburgers inside the tupperware.
+15. Go to the kitchen.
+16. Approach the cabinet1.
+17. Open the cabinet1.
+18. Grasp 2 tupperwares from the cabinet1.
+19. Approach the electric_refrigerator1.
+20. Open the electric_refrigerator1.
+21. Place the 2 tupperwares inside the electric_refrigerator1.
+22. Go to the dining_room.
+23. Approach the breakfast_table1.
+24. Open the breakfast_table1.
+25. Grasp 2 burritos from the breakfast_table1.
+26. Approach the tupperware.
+27. Open the tupperware.
+28. Place the 2 burritos inside the tupperware.
+29. Go to the kitchen.
+30. Approach the cabinet1.
+31. Open the cabinet1.
+32. Grasp 2 tupperwares from the cabinet1.
+33. Approach the electric_refrigerator1.
+34. Open the electric_refrigerator1.
+35. Place the 2 tupperwares inside the electric_refrigerator1.
+
+--------------------------------------------------------------------------------
+Full Description:
+--------------------------------------------------------------------------------
+Go to the dining_room. Approach the breakfast_table1. Open the breakfast_table1. Grasp the wine bottle from the breakfast_table1. Approach the electric_refrigerator1. Open the electric_refrigerator1. Place the wine bottle inside the electric_refrigerator1. Go to the dining_room. Approach the breakfast_table1. Open the breakfast_table1. Grasp 2 hamburgers from the breakfast_table1. Approach the tupperware. Open the tupperware. Place the 2 hamburgers inside the tupperware. Go to the kitchen. Approach the cabinet1. Open the cabinet1. Grasp 2 tupperwares from the cabinet1. Approach the electric_refrigerator1. Open the electric_refrigerator1. Place the 2 tupperwares inside the electric_refrigerator1. Go to the dining_room. Approach the breakfast_table1. Open the breakfast_table1. Grasp 2 burritos from the breakfast_table1. Approach the tupperware. Open the tupperware. Place the 2 burritos inside the tupperware. Go to the kitchen. Approach the cabinet1. Open the cabinet1. Grasp 2 tupperwares from the cabinet1. Approach the electric_refrigerator1. Open the electric_refrigerator1. Place the 2 tupperwares inside the electric_refrigerator1.

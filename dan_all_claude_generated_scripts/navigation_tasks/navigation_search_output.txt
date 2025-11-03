@@ -1,0 +1,84 @@
+Total activities: 1016
+Analyzing all tasks for room count...
+
+Analyzed 100/1016...
+Analyzed 200/1016...
+Analyzed 300/1016...
+Analyzed 400/1016...
+Analyzed 500/1016...
+Analyzed 600/1016...
+Analyzed 700/1016...
+Analyzed 800/1016...
+Analyzed 900/1016...
+\ is not recognized in problem
+Analyzed 1000/1016...
+
+
+Found 139 tasks with 2+ rooms (navigation-heavy)!
+
+==========================================================================================
+  1. turning_out_all_lights_before_sleep                     | R:7 | childs_room, dining_room, bathroom, kitchen (+3)
+  2. unpacking_moving_van                                    | R:4 | bedroom, garage, garden, kitchen
+  3. clean_the_exterior_of_your_garage                       | R:3 | garage, garden, bathroom
+  4. clean_your_house_after_a_wild_party                     | R:3 | living_room, kitchen, bathroom
+  5. cleaning_barbecue_grill                                 | R:3 | kitchen, garage, garden
+  6. cleaning_camper_or_RV                                   | R:3 | garage, garden, bathroom
+  7. cleaning_the_hot_tub                                    | R:3 | garage, garden, bathroom
+  8. cleaning_the_pool                                       | R:3 | garage, garden, bathroom
+  9. collecting_dishes_from_around_house                     | R:3 | bedroom, living_room, kitchen
+ 10. prepare_sea_salt_soak                                   | R:3 | bedroom, kitchen, bathroom
+ 11. wash_a_leotard                                          | R:3 | bedroom, closet, bathroom
+ 12. bottling_wine                                           | R:2 | kitchen, dining_room
+ 13. boxing_food_after_dinner                                | R:2 | kitchen, dining_room
+ 14. bringing_glass_to_recycling                             | R:2 | garden, kitchen
+ 15. bringing_in_kindling                                    | R:2 | living_room, garden
+ 16. bringing_in_mail                                        | R:2 | living_room, garden
+ 17. bringing_in_wood                                        | R:2 | corridor, garden
+ 18. bringing_laundry                                        | R:2 | living_room, utility_room
+ 19. bringing_newspaper_in                                   | R:2 | living_room, garden
+ 20. bringing_water                                          | R:2 | living_room, kitchen
+ 21. carrying_in_groceries                                   | R:2 | garage, kitchen
+ 22. carrying_out_garden_furniture                           | R:2 | living_room, garden
+ 23. carrying_water                                          | R:2 | kitchen, bathroom
+ 24. changing_dogs_water                                     | R:2 | living_room, kitchen
+ 25. changing_light_bulbs                                    | R:2 | bedroom, dining_room
+ 26. chlorinating_the_pool                                   | R:2 | garden, bathroom
+ 27. clean_a_computer_monitor                                | R:2 | computer_lab, bathroom
+ 28. clean_a_flat_panel_monitor                              | R:2 | shared_office, bathroom
+ 29. clean_a_gravestone                                      | R:2 | garden, bathroom
+ 30. clean_a_kitchen_table                                   | R:2 | kitchen, dining_room
+ 31. clean_a_longboard                                       | R:2 | kitchen, garden
+ 32. clean_a_mattress                                        | R:2 | bedroom, bathroom
+ 33. clean_a_sauna                                           | R:2 | sauna, bathroom
+ 34. clean_cement                                            | R:2 | garage, garden
+ 35. clean_piano_keys                                        | R:2 | living_room, utility_room
+ 36. clean_place_mats                                        | R:2 | dining_room, utility_room
+ 37. clean_skateboard_bearings                               | R:2 | bedroom, bathroom
+ 38. clean_up_after_a_dinner_party                           | R:2 | kitchen, dining_room
+ 39. clean_wine_glasses                                      | R:2 | kitchen, bar
+ 40. clean_your_goal_keeper_gloves                           | R:2 | kitchen, bathroom
+ 41. clean_your_kitty_litter_box                             | R:2 | bedroom, bathroom
+ 42. cleaning_carpets                                        | R:2 | corridor, utility_room
+ 43. cleaning_garage                                         | R:2 | storage_room, garage
+ 44. cleaning_high_chair                                     | R:2 | kitchen, dining_room
+ 45. cleaning_restaurant_table                               | R:2 | kitchen, dining_room
+ 46. cleaning_shoes                                          | R:2 | bedroom, bathroom
+ 47. cleaning_skis                                           | R:2 | bathroom, utility_room
+ 48. cleaning_sneakers                                       | R:2 | living_room, kitchen
+ 49. cleaning_table_after_clearing                           | R:2 | kitchen, dining_room
+ 50. cleaning_up_after_a_meal                                | R:2 | kitchen, dining_room
+ 51. cleaning_vehicles                                       | R:2 | garage, bathroom
+ 52. cleaning_windows                                        | R:2 | living_room, kitchen
+ 53. clearing_table_after_breakfast                          | R:2 | kitchen, dining_room
+ 54. clearing_table_after_dinner                             | R:2 | kitchen, dining_room
+ 55. clearing_table_after_snacks                             | R:2 | kitchen, dining_room
+ 56. clearing_table_after_supper                             | R:2 | kitchen, dining_room
+ 57. collecting_dishes_from_restaurant_tables                | R:2 | kitchen, dining_room
+ 58. collecting_mail_from_the_letterbox                      | R:2 | living_room, garden
+ 59. collecting_wood                                         | R:2 | living_room, garden
+ 60. decorating_outside_for_holidays                         | R:2 | living_room, garden
+
+
+Complete list saved to: navigation_tasks_full_list.txt
+Total: 139 navigation-heavy tasks
+Task names saved to: navigation_tasks_names_only.txt

@@ -1,0 +1,18 @@
+{
+  "task_name": "Carrying Out Garden Furniture",
+  "steps": [
+    "Go to the living_room.",
+    "Approach the floor1.",
+    "Open the floor1.",
+    "Grasp 2 lawn chairs from the floor1.",
+    "Approach the lawn1.",
+    "Place the 2 lawn chairs on top of the lawn1.",
+    "Go to the living_room.",
+    "Approach the floor1.",
+    "Open the floor1.",
+    "Grasp the barrow from the floor1.",
+    "Approach the lawn1.",
+    "Place the barrow on top of the lawn1."
+  ],
+  "description": "Go to the living_room. Approach the floor1. Open the floor1. Grasp 2 lawn chairs from the floor1. Approach the lawn1. Place the 2 lawn chairs on top of the lawn1. Go to the living_room. Approach the floor1. Open the floor1. Grasp the barrow from the floor1. Approach the lawn1. Place the barrow on top of the lawn1."
+}

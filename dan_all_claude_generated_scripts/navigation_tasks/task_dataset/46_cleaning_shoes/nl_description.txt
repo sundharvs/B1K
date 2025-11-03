@@ -1,0 +1,16 @@
+Task: Cleaning Shoes
+================================================================================
+
+Step-by-Step Instructions:
+--------------------------------------------------------------------------------
+1. Go to the bedroom.
+2. Approach the floor1.
+3. Open the floor1.
+4. Grasp the towel from the floor1.
+5. Approach the floor1.
+6. Place the towel on top of the floor1.
+
+--------------------------------------------------------------------------------
+Full Description:
+--------------------------------------------------------------------------------
+Go to the bedroom. Approach the floor1. Open the floor1. Grasp the towel from the floor1. Approach the floor1. Place the towel on top of the floor1.

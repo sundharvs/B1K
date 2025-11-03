@@ -1,0 +1,215 @@
+Building dataset for 50 tasks...
+
+[1/50] Processing: bringing_water
+  ✓ Copied BDDL file
+  ✓ Generated NL description (6 steps)
+
+[2/50] Processing: bringing_in_mail
+  ✓ Copied BDDL file
+  ✓ Generated NL description (5 steps)
+
+[3/50] Processing: carrying_in_groceries
+  ✓ Copied BDDL file
+  ✓ Generated NL description (12 steps)
+
+[4/50] Processing: bringing_laundry
+  ✓ Copied BDDL file
+  ✓ Generated NL description (6 steps)
+
+[5/50] Processing: bringing_newspaper_in
+  ✓ Copied BDDL file
+  ✓ Generated NL description (6 steps)
+
+[6/50] Processing: carrying_out_garden_furniture
+  ✓ Copied BDDL file
+  ✓ Generated NL description (12 steps)
+
+[7/50] Processing: bringing_in_wood
+  ✓ Copied BDDL file
+  ✓ Generated NL description (6 steps)
+
+[8/50] Processing: bringing_glass_to_recycling
+  ✓ Copied BDDL file
+  ✓ Generated NL description (8 steps)
+
+[9/50] Processing: bringing_paper_to_recycling
+  ✓ Copied BDDL file
+  ✓ Generated NL description (8 steps)
+
+[10/50] Processing: bringing_in_kindling
+  ✓ Copied BDDL file
+  ✓ Generated NL description (12 steps)
+
+[11/50] Processing: turning_out_all_lights_before_sleep
+  ✓ Copied BDDL file
+  ✓ Generated NL description (1 steps)
+
+[12/50] Processing: unpacking_moving_van
+  ✓ Copied BDDL file
+  ✓ Generated NL description (22 steps)
+
+[13/50] Processing: clean_the_exterior_of_your_garage
+  ✓ Copied BDDL file
+  ✓ Generated NL description (1 steps)
+
+[14/50] Processing: clean_your_house_after_a_wild_party
+  ✓ Copied BDDL file
+  ✓ Generated NL description (14 steps)
+
+[15/50] Processing: cleaning_barbecue_grill
+  ✓ Copied BDDL file
+  ✓ Generated NL description (1 steps)
+
+[16/50] Processing: cleaning_camper_or_RV
+  ✓ Copied BDDL file
+  ✓ Generated NL description (1 steps)
+
+[17/50] Processing: cleaning_the_hot_tub
+  ✓ Copied BDDL file
+  ✓ Generated NL description (1 steps)
+
+[18/50] Processing: cleaning_the_pool
+  ✓ Copied BDDL file
+  ✓ Generated NL description (1 steps)
+
+[19/50] Processing: collecting_dishes_from_around_house
+  ✓ Copied BDDL file
+  ✓ Generated NL description (14 steps)
+
+[20/50] Processing: prepare_sea_salt_soak
+  ✓ Copied BDDL file
+  ✓ Generated NL description (1 steps)
+
+[21/50] Processing: wash_a_leotard
+  ✓ Copied BDDL file
+  ✓ Generated NL description (1 steps)
+
+[22/50] Processing: carrying_water
+  ✓ Copied BDDL file
+  ✓ Generated NL description (12 steps)
+
+[23/50] Processing: bottling_wine
+  ✓ Copied BDDL file
+  ✓ Generated NL description (1 steps)
+
+[24/50] Processing: boxing_food_after_dinner
+  ✓ Copied BDDL file
+  ✓ Generated NL description (14 steps)
+
+[25/50] Processing: changing_dogs_water
+  ✓ Copied BDDL file
+  ✓ Generated NL description (6 steps)
+
+[26/50] Processing: changing_light_bulbs
+  ✓ Copied BDDL file
+  ✓ Generated NL description (1 steps)
+
+[27/50] Processing: chlorinating_the_pool
+  ✓ Copied BDDL file
+  ✓ Generated NL description (1 steps)
+
+[28/50] Processing: clean_a_computer_monitor
+  ✓ Copied BDDL file
+  ✓ Generated NL description (1 steps)
+
+[29/50] Processing: clean_a_flat_panel_monitor
+  ✓ Copied BDDL file
+  ✓ Generated NL description (1 steps)
+
+[30/50] Processing: clean_a_gravestone
+  ✓ Copied BDDL file
+  ✓ Generated NL description (1 steps)
+
+[31/50] Processing: clean_a_kitchen_table
+  ✓ Copied BDDL file
+  ✓ Generated NL description (13 steps)
+
+[32/50] Processing: clean_a_longboard
+  ✓ Copied BDDL file
+  ✓ Generated NL description (1 steps)
+
+[33/50] Processing: clean_a_mattress
+  ✓ Copied BDDL file
+  ✓ Generated NL description (1 steps)
+
+[34/50] Processing: clean_a_sauna
+  ✓ Copied BDDL file
+  ✓ Generated NL description (1 steps)
+
+[35/50] Processing: clean_cement
+  ✓ Copied BDDL file
+  ✓ Generated NL description (1 steps)
+
+[36/50] Processing: clean_piano_keys
+  ✓ Copied BDDL file
+  ✓ Generated NL description (1 steps)
+
+[37/50] Processing: clean_place_mats
+  ✓ Copied BDDL file
+  ✓ Generated NL description (1 steps)
+
+[38/50] Processing: clean_skateboard_bearings
+  ✓ Copied BDDL file
+  ✓ Generated NL description (1 steps)
+
+[39/50] Processing: clean_up_after_a_dinner_party
+  ✓ Copied BDDL file
+  ✓ Generated NL description (35 steps)
+
+[40/50] Processing: clean_wine_glasses
+  ✓ Copied BDDL file
+  ✓ Generated NL description (1 steps)
+
+[41/50] Processing: clean_your_goal_keeper_gloves
+  ✓ Copied BDDL file
+  ✓ Generated NL description (1 steps)
+
+[42/50] Processing: clean_your_kitty_litter_box
+  ✓ Copied BDDL file
+  ✓ Generated NL description (1 steps)
+
+[43/50] Processing: cleaning_carpets
+  ✓ Copied BDDL file
+  ✓ Generated NL description (1 steps)
+
+[44/50] Processing: cleaning_garage
+  ✓ Copied BDDL file
+  ✓ Generated NL description (6 steps)
+
+[45/50] Processing: cleaning_high_chair
+  ✓ Copied BDDL file
+  ✓ Generated NL description (1 steps)
+
+[46/50] Processing: cleaning_shoes
+  ✓ Copied BDDL file
+  ✓ Generated NL description (6 steps)
+
+[47/50] Processing: cleaning_sneakers
+  ✓ Copied BDDL file
+  ✗ Failed to generate NL: slice indices must be integers or None or have an __index__ method
+
+[48/50] Processing: cleaning_vehicles
+  ✓ Copied BDDL file
+  ✓ Generated NL description (1 steps)
+
+[49/50] Processing: cleaning_windows
+  ✓ Copied BDDL file
+  ✓ Generated NL description (1 steps)
+
+[50/50] Processing: putting_away_toys
+  ✓ Copied BDDL file
+  ✓ Generated NL description (1 steps)
+
+
+================================================================================
+DATASET BUILD COMPLETE
+================================================================================
+Total tasks: 50
+Successfully processed: 49
+Failed: 1
+
+Dataset location: task_dataset/
+Index file: task_dataset/INDEX.md
+
+Failed tasks:
+  - cleaning_sneakers: NL generation failed: slice indices must be integers or None or have an __index__ method

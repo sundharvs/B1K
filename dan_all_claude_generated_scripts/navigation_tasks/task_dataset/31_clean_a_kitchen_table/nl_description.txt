@@ -1,0 +1,23 @@
+Task: Clean A Kitchen Table
+================================================================================
+
+Step-by-Step Instructions:
+--------------------------------------------------------------------------------
+1. Go to the dining_room.
+2. Approach the table1.
+3. Open the table1.
+4. Grasp the chopping board from the table1.
+5. Approach the sink1.
+6. Open the sink1.
+7. Place the chopping board inside the sink1.
+8. Go to the dining_room.
+9. Approach the table1.
+10. Open the table1.
+11. Grasp the chopping board from the table1.
+12. Approach the sink1.
+13. Place the chopping board on top of the sink1.
+
+--------------------------------------------------------------------------------
+Full Description:
+--------------------------------------------------------------------------------
+Go to the dining_room. Approach the table1. Open the table1. Grasp the chopping board from the table1. Approach the sink1. Open the sink1. Place the chopping board inside the sink1. Go to the dining_room. Approach the table1. Open the table1. Grasp the chopping board from the table1. Approach the sink1. Place the chopping board on top of the sink1.

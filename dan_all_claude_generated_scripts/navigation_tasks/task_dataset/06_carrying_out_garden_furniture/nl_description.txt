@@ -1,0 +1,22 @@
+Task: Carrying Out Garden Furniture
+================================================================================
+
+Step-by-Step Instructions:
+--------------------------------------------------------------------------------
+1. Go to the living_room.
+2. Approach the floor1.
+3. Open the floor1.
+4. Grasp 2 lawn chairs from the floor1.
+5. Approach the lawn1.
+6. Place the 2 lawn chairs on top of the lawn1.
+7. Go to the living_room.
+8. Approach the floor1.
+9. Open the floor1.
+10. Grasp the barrow from the floor1.
+11. Approach the lawn1.
+12. Place the barrow on top of the lawn1.
+
+--------------------------------------------------------------------------------
+Full Description:
+--------------------------------------------------------------------------------
+Go to the living_room. Approach the floor1. Open the floor1. Grasp 2 lawn chairs from the floor1. Approach the lawn1. Place the 2 lawn chairs on top of the lawn1. Go to the living_room. Approach the floor1. Open the floor1. Grasp the barrow from the floor1. Approach the lawn1. Place the barrow on top of the lawn1.

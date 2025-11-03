@@ -1,0 +1,12 @@
+{
+  "task_name": "Bringing Newspaper In",
+  "steps": [
+    "Go to the garden.",
+    "Approach the driveway1.",
+    "Open the driveway1.",
+    "Grasp the newspaper from the driveway1.",
+    "Approach the coffee_table1.",
+    "Place the newspaper on top of the coffee_table1."
+  ],
+  "description": "Go to the garden. Approach the driveway1. Open the driveway1. Grasp the newspaper from the driveway1. Approach the coffee_table1. Place the newspaper on top of the coffee_table1."
+}

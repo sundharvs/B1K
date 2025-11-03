@@ -1,0 +1,12 @@
+{
+  "task_name": "Cleaning Garage",
+  "steps": [
+    "Go to the garage.",
+    "Approach the floor1.",
+    "Open the floor1.",
+    "Grasp 2 bottles from the floor1.",
+    "Approach the table1.",
+    "Place the 2 bottles on top of the table1."
+  ],
+  "description": "Go to the garage. Approach the floor1. Open the floor1. Grasp 2 bottles from the floor1. Approach the table1. Place the 2 bottles on top of the table1."
+}

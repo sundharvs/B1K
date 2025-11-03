@@ -1,0 +1,18 @@
+{
+  "task_name": "Carrying Water",
+  "steps": [
+    "Go to the bathroom.",
+    "Approach the shelf1.",
+    "Open the shelf1.",
+    "Grasp the water bottle from the shelf1.",
+    "Approach the backpack1.",
+    "Place the water bottle next to the backpack1.",
+    "Go to the bathroom.",
+    "Approach the shelf1.",
+    "Open the shelf1.",
+    "Grasp the water bottle from the shelf1.",
+    "Approach the floor2.",
+    "Place the water bottle on top of the floor2."
+  ],
+  "description": "Go to the bathroom. Approach the shelf1. Open the shelf1. Grasp the water bottle from the shelf1. Approach the backpack1. Place the water bottle next to the backpack1. Go to the bathroom. Approach the shelf1. Open the shelf1. Grasp the water bottle from the shelf1. Approach the floor2. Place the water bottle on top of the floor2."
+}

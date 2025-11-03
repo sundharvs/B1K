@@ -1,0 +1,24 @@
+Task: Boxing Food After Dinner
+================================================================================
+
+Step-by-Step Instructions:
+--------------------------------------------------------------------------------
+1. Approach the plate3.
+2. Open the plate3.
+3. Grasp 3 kabobs from the plate3.
+4. Approach the tupperware1.
+5. Open the tupperware1.
+6. Place the 3 kabobs inside the tupperware1.
+7. Go to the dining_room.
+8. Approach the breakfast_table1.
+9. Open the breakfast_table1.
+10. Grasp the tupperware from the breakfast_table1.
+11. Approach the electric_refrigerator1.
+12. Open the electric_refrigerator1.
+13. Place the tupperware inside the electric_refrigerator1.
+14. Close the electric_refrigerator1.
+
+--------------------------------------------------------------------------------
+Full Description:
+--------------------------------------------------------------------------------
+Approach the plate3. Open the plate3. Grasp 3 kabobs from the plate3. Approach the tupperware1. Open the tupperware1. Place the 3 kabobs inside the tupperware1. Go to the dining_room. Approach the breakfast_table1. Open the breakfast_table1. Grasp the tupperware from the breakfast_table1. Approach the electric_refrigerator1. Open the electric_refrigerator1. Place the tupperware inside the electric_refrigerator1. Close the electric_refrigerator1.

@@ -1,0 +1,16 @@
+Task: Bringing Laundry
+================================================================================
+
+Step-by-Step Instructions:
+--------------------------------------------------------------------------------
+1. Approach the hamper1.
+2. Open the hamper1.
+3. Grasp 2 garments from the hamper1.
+4. Approach the washer1.
+5. Open the washer1.
+6. Place the 2 garments inside the washer1.
+
+--------------------------------------------------------------------------------
+Full Description:
+--------------------------------------------------------------------------------
+Approach the hamper1. Open the hamper1. Grasp 2 garments from the hamper1. Approach the washer1. Open the washer1. Place the 2 garments inside the washer1.

@@ -1,0 +1,12 @@
+{
+  "task_name": "Bringing Laundry",
+  "steps": [
+    "Approach the hamper1.",
+    "Open the hamper1.",
+    "Grasp 2 garments from the hamper1.",
+    "Approach the washer1.",
+    "Open the washer1.",
+    "Place the 2 garments inside the washer1."
+  ],
+  "description": "Approach the hamper1. Open the hamper1. Grasp 2 garments from the hamper1. Approach the washer1. Open the washer1. Place the 2 garments inside the washer1."
+}

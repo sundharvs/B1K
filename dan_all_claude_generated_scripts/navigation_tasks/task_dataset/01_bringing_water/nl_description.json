@@ -1,0 +1,12 @@
+{
+  "task_name": "Bringing Water",
+  "steps": [
+    "Go to the kitchen.",
+    "Approach the electric_refrigerator1.",
+    "Open the electric_refrigerator1.",
+    "Grasp 2 bottles from the electric_refrigerator1.",
+    "Approach the coffee_table1.",
+    "Place the 2 bottles on top of the coffee_table1."
+  ],
+  "description": "Go to the kitchen. Approach the electric_refrigerator1. Open the electric_refrigerator1. Grasp 2 bottles from the electric_refrigerator1. Approach the coffee_table1. Place the 2 bottles on top of the coffee_table1."
+}

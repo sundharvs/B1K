@@ -1,0 +1,24 @@
+Task: Collecting Dishes From Around House
+================================================================================
+
+Step-by-Step Instructions:
+--------------------------------------------------------------------------------
+1. Go to the living_room.
+2. Approach the coffee_table1.
+3. Open the coffee_table1.
+4. Grasp 2 mugs from the coffee_table1.
+5. Approach the sink1.
+6. Open the sink1.
+7. Place the 2 mugs inside the sink1.
+8. Go to the bedroom.
+9. Approach the console_table1.
+10. Open the console_table1.
+11. Grasp the bowl from the console_table1.
+12. Approach the sink1.
+13. Open the sink1.
+14. Place the bowl inside the sink1.
+
+--------------------------------------------------------------------------------
+Full Description:
+--------------------------------------------------------------------------------
+Go to the living_room. Approach the coffee_table1. Open the coffee_table1. Grasp 2 mugs from the coffee_table1. Approach the sink1. Open the sink1. Place the 2 mugs inside the sink1. Go to the bedroom. Approach the console_table1. Open the console_table1. Grasp the bowl from the console_table1. Approach the sink1. Open the sink1. Place the bowl inside the sink1.

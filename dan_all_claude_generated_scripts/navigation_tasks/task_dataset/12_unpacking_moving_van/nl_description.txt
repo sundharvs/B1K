@@ -1,0 +1,32 @@
+Task: Unpacking Moving Van
+================================================================================
+
+Step-by-Step Instructions:
+--------------------------------------------------------------------------------
+1. Approach the carton1.
+2. Open the carton1.
+3. Grasp the saucepot from the carton1.
+4. Approach the cabinet1.
+5. Open the cabinet1.
+6. Place the saucepot inside the cabinet1.
+7. Approach the carton1.
+8. Open the carton1.
+9. Grasp the pan from the carton1.
+10. Approach the cabinet1.
+11. Open the cabinet1.
+12. Place the pan inside the cabinet1.
+13. Approach the pickup1.
+14. Open the pickup1.
+15. Grasp the blanket from the pickup1.
+16. Approach the bed1.
+17. Place the blanket on top of the bed1.
+18. Approach the pickup1.
+19. Open the pickup1.
+20. Grasp the carton from the pickup1.
+21. Approach the floor1.
+22. Place the carton on top of the floor1.
+
+--------------------------------------------------------------------------------
+Full Description:
+--------------------------------------------------------------------------------
+Approach the carton1. Open the carton1. Grasp the saucepot from the carton1. Approach the cabinet1. Open the cabinet1. Place the saucepot inside the cabinet1. Approach the carton1. Open the carton1. Grasp the pan from the carton1. Approach the cabinet1. Open the cabinet1. Place the pan inside the cabinet1. Approach the pickup1. Open the pickup1. Grasp the blanket from the pickup1. Approach the bed1. Place the blanket on top of the bed1. Approach the pickup1. Open the pickup1. Grasp the carton from the pickup1. Approach the floor1. Place the carton on top of the floor1.

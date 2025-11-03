@@ -1,0 +1,19 @@
+{
+  "task_name": "Clean A Kitchen Table",
+  "steps": [
+    "Go to the dining_room.",
+    "Approach the table1.",
+    "Open the table1.",
+    "Grasp the chopping board from the table1.",
+    "Approach the sink1.",
+    "Open the sink1.",
+    "Place the chopping board inside the sink1.",
+    "Go to the dining_room.",
+    "Approach the table1.",
+    "Open the table1.",
+    "Grasp the chopping board from the table1.",
+    "Approach the sink1.",
+    "Place the chopping board on top of the sink1."
+  ],
+  "description": "Go to the dining_room. Approach the table1. Open the table1. Grasp the chopping board from the table1. Approach the sink1. Open the sink1. Place the chopping board inside the sink1. Go to the dining_room. Approach the table1. Open the table1. Grasp the chopping board from the table1. Approach the sink1. Place the chopping board on top of the sink1."
+}

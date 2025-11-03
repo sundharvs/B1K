@@ -1,0 +1,12 @@
+{
+  "task_name": "Changing Dogs Water",
+  "steps": [
+    "Go to the living_room.",
+    "Approach the floor1.",
+    "Open the floor1.",
+    "Grasp the bowl from the floor1.",
+    "Approach the floor1.",
+    "Place the bowl on top of the floor1."
+  ],
+  "description": "Go to the living_room. Approach the floor1. Open the floor1. Grasp the bowl from the floor1. Approach the floor1. Place the bowl on top of the floor1."
+}

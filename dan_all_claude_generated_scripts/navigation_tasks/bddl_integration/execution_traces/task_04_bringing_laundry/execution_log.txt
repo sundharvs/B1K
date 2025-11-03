@@ -1,0 +1,41 @@
+Traceback (most recent call last):
+  File "/home/bchoe7/B1K/dan_all_claude_generated_scripts/navigation_tasks/bddl_integration/run_bddl_framework.py", line 234, in process_single_task
+    planning_result = solver.solve(selected_planner, **planner_kwargs)
+  File "/home/bchoe7/B1K/dan_all_claude_generated_scripts/navigation_tasks/bddl_integration/unified_task_interface.py", line 365, in solve
+    self.env = self.create_environment()
+  File "/home/bchoe7/B1K/dan_all_claude_generated_scripts/navigation_tasks/bddl_integration/unified_task_interface.py", line 294, in create_environment
+    raise ValueError("Need at least 2 waypoints to create environment")
+ValueError: Need at least 2 waypoints to create environment
+
+======================================================================
+Processing: 04_bringing_laundry
+======================================================================
+
+[1/4] Parsing BDDL NL task...
+  ✓ Parsed: Bringing Laundry
+  ✓ Waypoints: 2
+
+[2/4] Simplifying to navigation-only task...
+  ✓ Analysis method: KEYWORD
+  ✓ Navigation description: Navigate from hamper to washer.
+  ✓ Constraints: 3
+    - Temporal: False
+    - Spatial: True
+    - Ordering: False
+  ✓ Complexity score: 0.41
+
+[3/4] Selecting planner...
+  → Forced planner: hybrid
+  (Recommended: milp)
+
+[4/4] Executing planning with HYBRID...
+
+✗ ERROR: Need at least 2 waypoints to create environment
+
+======================================================================
+RESULT SUMMARY
+======================================================================
+Task: UNKNOWN
+Planner: none
+Success: ✗ NO
+======================================================================
