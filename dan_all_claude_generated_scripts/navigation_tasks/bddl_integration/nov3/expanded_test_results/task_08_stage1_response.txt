@@ -1,0 +1,10 @@
+```analysis
+Task type: flexible_order_collection
+Waypoint order: flexible
+Navigation scale: hierarchical
+Reasoning: The task involves collecting dirty clothes from multiple locations (bedroom hamper, bathroom floor, and laundry room) and placing them into the washing machine. The order of visiting these locations is flexible, as the goal is to minimize the total travel distance. Therefore, using a TSP solver to determine the optimal visit order is appropriate. The navigation scale is hierarchical because it involves both global navigation between rooms and local navigation within rooms to specific objects (e.g., hamper, washing machine). A* is suitable for global navigation between rooms, while RRT can be used for local navigation within rooms to approach specific objects.
+```
+
+```answer
+ANSWER=['milp_tsp', 'astar', 'rrt']
+```

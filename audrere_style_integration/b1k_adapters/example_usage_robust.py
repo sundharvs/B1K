@@ -147,7 +147,7 @@ def run_robust_demo(scene_dir: str, output_path: str = "b1k_robust_demo.png", st
     if verbose:
         print(f"\n3. Testing RRT planner...")
     try:
-        # Uses world-space sampling (0.005m = 0.5 pixels) - no walls can be missed!
+        # Balanced approach: 0.08m steps + path simplification for optimal direct paths
         rrt_path = solve_rrt(env, max_iterations=10000)
         rrt_result = env.evaluate(rrt_path)
 

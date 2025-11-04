@@ -1,0 +1,55 @@
+The error you're encountering is due to the use of a list as a condition in an `if` statement. In Python, lists (or numpy arrays) cannot be directly used as conditions because their truth value is ambiguous. Instead, you should check if the list is empty by using `len(full_path) > 0` or simply `full_path is not None`.
+
+Let's correct the code:
+
+```python
+import numpy as np
+from planning_apis.astar import solve_sequence as solve_astar
+from planning_apis.rrt import solve_sequence as solve_rrt
+
+def find_path(env, waypoint_positions):
+    '''
+    Find path for hierarchical navigation task.
+
+    Args:
+        env: Environment object with:
+            - binary_map: (H, W) numpy array
+            - is_navigable(pos): Check if position is navigable
+            - x_min, x_max, y_min, y_max: Map bounds
+            - map_resolution: meters per pixel
+        waypoint_positions: Dict mapping waypoint names to (x, y) tuples
+
+    Returns:
+        path: (N, 2) numpy array of waypoints from start to goal
+    '''
+    # Define the sequence of tasks
+    tasks = [
+        ('__start__', 'kitchen', 'refrigerator'),  # Move to kitchen and approach fridge
+        ('refrigerator', 'living_room', 'coffee_table'),  # Move to living room and approach coffee table
+        ('coffee_table', 'kitchen', 'refrigerator')  # Return to kitchen to close fridge
+    ]
+
+    full_path = None
+
+    for start_room, dest_room, object_pos in tasks:
+        # Inter-room navigation: Use A* to navigate to destination room
+        inter_room_path = solve_astar(env, start=waypoint_positions[start_room], goal=waypoint_positions[dest_room])
+
+        # Intra-room navigation: Use RRT to approach object within room
+        intra_room_path = solve_rrt(env, start=inter_room_path[-1], goal=waypoint_positions[object_pos])
+
+        # Combine paths, avoiding duplicate connection point
+        if full_path is not None:
+            full_path = np.vstack([full_path, inter_room_path[1:], intra_room_path[1:]])
+        else:
+            full_path = np.vstack([inter_room_path, intra_room_path[1:]])
+
+    return full_path
+```
+
+### Key Changes:
+1. **Initialization of `full_path`**: Changed from an empty list to `None` to handle the initial condition check correctly.
+2. **Condition Check**: Used `full_path is not None` to check if `full_path` has been initialized with a path before concatenating new segments.
+3. **Concatenation**: Ensured that `np.vstack()` is used correctly to concatenate paths, avoiding duplicate points.
+
+This should resolve the ambiguity error and correctly concatenate the paths for hierarchical navigation.

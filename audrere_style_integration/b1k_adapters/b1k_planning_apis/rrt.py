@@ -108,12 +108,62 @@ def extract_path(goal_node: Node) -> np.ndarray:
     return np.array(path)
 
 
+def simplify_path(path: np.ndarray, env, resolution: float = 0.005, max_segment_length: float = None) -> np.ndarray:
+    """
+    Simplify path by removing unnecessary waypoints using shortcut method.
+
+    Iteratively tries to connect non-adjacent waypoints directly. If the direct
+    connection is collision-free, removes intermediate waypoints.
+
+    Args:
+        path: (N, 2) numpy array of waypoints
+        env: Environment with is_navigable() method
+        resolution: Collision checking resolution (default: 0.005m)
+        max_segment_length: Maximum distance between consecutive waypoints (optional)
+                          Limits simplification to prevent overly sparse paths.
+
+    Returns:
+        (M, 2) simplified path with M <= N waypoints
+    """
+    if len(path) <= 2:
+        return path
+
+    simplified = [path[0]]  # Always keep start
+    current_idx = 0
+
+    while current_idx < len(path) - 1:
+        # Try to connect to furthest possible waypoint
+        furthest_idx = current_idx + 1
+
+        for next_idx in range(len(path) - 1, current_idx, -1):
+            # Check distance constraint if specified
+            if max_segment_length is not None:
+                segment_dist = np.linalg.norm(path[next_idx] - path[current_idx])
+                if segment_dist > max_segment_length:
+                    continue
+
+            if is_collision_free(path[current_idx], path[next_idx], env, resolution):
+                furthest_idx = next_idx
+                break
+
+        # Add the furthest reachable waypoint
+        if furthest_idx < len(path):
+            simplified.append(path[furthest_idx])
+            current_idx = furthest_idx
+        else:
+            break
+
+    return np.array(simplified)
+
+
 def solve_sequence(
     env,
-    max_iterations: int = 5000,
-    step_size: float = 0.05,
+    max_iterations: int = 10000,
+    step_size: float = 0.08,
     goal_tolerance: float = 0.5,
-    goal_bias: float = 0.1
+    goal_bias: float = 0.15,
+    simplify: bool = True,
+    max_segment_length: float = 0.9
 ) -> np.ndarray:
     """
     RRT pathfinding with world-space collision checking.
@@ -127,12 +177,16 @@ def solve_sequence(
             - goal_pos: (x, y) goal position
             - x_min, x_max, y_min, y_max: map bounds
             - is_navigable(pos): collision checking function
-        max_iterations: Maximum number of sampling iterations
-        step_size: Maximum step size for tree extension (default: 0.05m = 5cm)
-                   Smaller steps create smoother paths.
-                   5cm step = 5 pixels on 0.01m/pixel maps.
+        max_iterations: Maximum number of sampling iterations (default: 10000)
+        step_size: Maximum step size for tree extension (default: 0.08m = 8cm)
+                   Balanced for reliability and efficiency. Combined with
+                   path simplification for optimal results.
         goal_tolerance: Distance to goal for success
-        goal_bias: Probability of sampling goal directly
+        goal_bias: Probability of sampling goal directly (default: 0.15)
+        simplify: Whether to apply path simplification (default: True)
+                  Removes unnecessary waypoints for more direct paths.
+        max_segment_length: Maximum distance between waypoints after simplification
+                           (default: 0.9m). Controls waypoint density.
 
     Returns:
         path: (N, 2) numpy array of waypoints from start to goal
@@ -177,8 +231,14 @@ def solve_sequence(
                     goal_node.parent = new_node
                     tree.append(goal_node)
 
-                    # Extract and return path
-                    return extract_path(goal_node)
+                    # Extract path
+                    path = extract_path(goal_node)
+
+                    # Apply simplification if requested
+                    if simplify:
+                        path = simplify_path(path, env, max_segment_length=max_segment_length)
+
+                    return path
 
     # No path found within iteration limit
     raise ValueError(f"RRT failed to find path within {max_iterations} iterations")

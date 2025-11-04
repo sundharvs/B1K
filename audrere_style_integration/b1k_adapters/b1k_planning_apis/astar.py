@@ -27,7 +27,83 @@ def euclidean_distance(pos1: Tuple[int, int], pos2: Tuple[int, int]) -> float:
     return np.sqrt((pos1[0] - pos2[0])**2 + (pos1[1] - pos2[1])**2)
 
 
-def solve_sequence(env) -> np.ndarray:
+def is_collision_free(from_pos: np.ndarray, to_pos: np.ndarray, env, resolution: float = 0.005) -> bool:
+    """
+    Check if path from from_pos to to_pos is collision-free.
+
+    Args:
+        from_pos: Start position in world coordinates
+        to_pos: End position in world coordinates
+        env: Environment with is_navigable() method
+        resolution: Sampling interval in world coordinates (default: 0.005m)
+
+    Returns:
+        True if collision-free, False otherwise
+    """
+    # Check endpoints first
+    if not env.is_navigable(from_pos):
+        return False
+    if not env.is_navigable(to_pos):
+        return False
+
+    # Calculate distance in world space
+    dist = np.linalg.norm(to_pos - from_pos)
+
+    if dist == 0:
+        return True
+
+    # Sample at fine intervals in WORLD SPACE
+    num_checks = int(np.ceil(dist / resolution))
+
+    # Check intermediate points
+    for i in range(1, num_checks):
+        t = i / num_checks
+        pos = (1 - t) * from_pos + t * to_pos
+
+        if not env.is_navigable(pos):
+            return False
+
+    return True
+
+
+def simplify_path(path: np.ndarray, env, resolution: float = 0.005) -> np.ndarray:
+    """
+    Simplify path by removing unnecessary waypoints using shortcut method.
+
+    Args:
+        path: (N, 2) numpy array of waypoints
+        env: Environment with is_navigable() method
+        resolution: Collision checking resolution (default: 0.005m)
+
+    Returns:
+        (M, 2) simplified path with M <= N waypoints
+    """
+    if len(path) <= 2:
+        return path
+
+    simplified = [path[0]]  # Always keep start
+    current_idx = 0
+
+    while current_idx < len(path) - 1:
+        # Try to connect to furthest possible waypoint
+        furthest_idx = current_idx + 1
+
+        for next_idx in range(len(path) - 1, current_idx, -1):
+            if is_collision_free(path[current_idx], path[next_idx], env, resolution):
+                furthest_idx = next_idx
+                break
+
+        # Add the furthest reachable waypoint
+        if furthest_idx < len(path):
+            simplified.append(path[furthest_idx])
+            current_idx = furthest_idx
+        else:
+            break
+
+    return np.array(simplified)
+
+
+def solve_sequence(env, simplify: bool = True) -> np.ndarray:
     """
     A* pathfinding on the environment's binary map.
 
@@ -37,6 +113,8 @@ def solve_sequence(env) -> np.ndarray:
             - goal_pos: (x, y) in world coordinates
             - _binary_map: (H, W) array, 0=occupied, 255=free
             - world_to_pixel: conversion function
+        simplify: Whether to apply path simplification (default: True)
+                  Removes unnecessary waypoints for more direct paths.
 
     Returns:
         path: (N, 2) numpy array of waypoints in world coordinates
@@ -105,7 +183,13 @@ def solve_sequence(env) -> np.ndarray:
                 world_y = (pixel_xy_y - height / 2.0) * env._map_resolution
                 path_world.append([world_x, world_y])
 
-            return np.array(path_world)
+            path = np.array(path_world)
+
+            # Apply simplification if requested
+            if simplify:
+                path = simplify_path(path, env)
+
+            return path
 
         # Mark as visited
         closed_set.add(current.pos)

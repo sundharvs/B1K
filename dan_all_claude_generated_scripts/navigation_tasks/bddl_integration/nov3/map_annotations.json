@@ -1,0 +1,232 @@
+{
+  "kitchen": {
+    "x": 775.1763256773929,
+    "y": 449.1388259886912,
+    "category": "Rooms"
+  },
+  "living_room": {
+    "x": 1183.3766350616834,
+    "y": 484.1042727092288,
+    "category": "Rooms"
+  },
+  "garden": {
+    "x": 442.9079262683724,
+    "y": 1693.42742951959,
+    "category": "Rooms"
+  },
+  "driveway": {
+    "x": 177.0925513479051,
+    "y": 1647.5971294250953,
+    "category": "Rooms"
+  },
+  "bedroom": {
+    "x": 1228.896560257364,
+    "y": 1338.2430091561569,
+    "category": "Rooms"
+  },
+  "laundry_room": {
+    "x": 247.28799792204518,
+    "y": 784.662767485438,
+    "category": "Rooms"
+  },
+  "refrigerator": {
+    "x": 908.0847285237471,
+    "y": 570.5902597586953,
+    "category": "Furniture & Fixtures"
+  },
+  "fireplace": {
+    "x": 1350.349468015427,
+    "y": 602.6716398254496,
+    "category": "Furniture & Fixtures"
+  },
+  "bed": {
+    "x": 1315.9740299977452,
+    "y": 1152.6305779099157,
+    "category": "Furniture & Fixtures"
+  },
+  "kitchen_cabinet": {
+    "x": 940.177342311523,
+    "y": 222.5505510544299,
+    "category": "Furniture & Fixtures"
+  },
+  "car": {
+    "x": 633.1034291684098,
+    "y": 1148.047553743282,
+    "category": "Containers & Storage"
+  },
+  "hamper": {
+    "x": 931.0,
+    "y": 1260.3316013291028,
+    "category": "Containers & Storage"
+  },
+  "washing_machine": {
+    "x": 173.8692594430995,
+    "y": 624.0592770650815,
+    "category": "Containers & Storage"
+  },
+  "recycling_bin": {
+    "x": 788.7502528529621,
+    "y": 1704.7026150040208,
+    "category": "Containers & Storage"
+  },
+  "bottle_1": {
+    "x": 924.1169474727526,
+    "y": 573.5877106039675,
+    "category": "Objects"
+  },
+  "bottle_2": {
+    "x": 933.294335659424,
+    "y": 594.2329357907813,
+    "category": "Objects"
+  },
+  "mail": {
+    "x": 768.3026478284239,
+    "y": 1574.2687456601793,
+    "category": "Objects"
+  },
+  "sack": {
+    "x": 532.2769116551228,
+    "y": 811.1952487016472,
+    "category": "Objects"
+  },
+  "tomato": {
+    "x": 529.9853996535487,
+    "y": 811.1952487008214,
+    "category": "Objects"
+  },
+  "milk_carton": {
+    "x": 637.3250460873214,
+    "y": 1172.4054800732713,
+    "category": "Objects"
+  },
+  "newspaper": {
+    "x": 179.37909557890748,
+    "y": 1748.4352136380908,
+    "category": "Objects"
+  },
+  "lawn_chair_1": {
+    "x": 1075.5431465159659,
+    "y": 672.2403480821888,
+    "category": "Objects"
+  },
+  "wheelbarrow": {
+    "x": 1100.573014943699,
+    "y": 662.2513691720142,
+    "category": "Objects"
+  },
+  "plywood_1": {
+    "x": 453.7750248680961,
+    "y": 1748.2953415889958,
+    "category": "Objects"
+  },
+  "plywood_2": {
+    "x": 485.89593657131877,
+    "y": 1752.8840436057353,
+    "category": "Objects"
+  },
+  "plywood_3": {
+    "x": 508.83944499504673,
+    "y": 1752.884043607523,
+    "category": "Objects"
+  },
+  "water_glass": {
+    "x": 940.1774033696731,
+    "y": 360.21308225966277,
+    "category": "Objects"
+  },
+  "paper_2": {
+    "x": 749.7462834489595,
+    "y": 775.4905847373636,
+    "category": "Objects"
+  },
+  "paper_3": {
+    "x": 816.2824578790887,
+    "y": 686.0109018830522,
+    "category": "Objects"
+  },
+  "firewood_1": {
+    "x": 185.3359762140733,
+    "y": 1596.8681863230922,
+    "category": "Objects"
+  },
+  "firewood_2": {
+    "x": 185.33597621407353,
+    "y": 1596.868186323092,
+    "category": "Objects"
+  },
+  "firewood_3": {
+    "x": 192.21902874132797,
+    "y": 1596.8681863230922,
+    "category": "Objects"
+  },
+  "pan": {
+    "x": 942.457636147029,
+    "y": 233.7357773993881,
+    "category": "Objects"
+  },
+  "saucepot": {
+    "x": 931.0,
+    "y": 245.19179296222546,
+    "category": "Objects"
+  },
+  "light_switch_kitchen": {
+    "x": 632.7363749321285,
+    "y": 309.73530295509704,
+    "category": "Objects"
+  },
+  "light_switch_living_room": {
+    "x": 1178.789882127099,
+    "y": 275.3220912523316,
+    "category": "Objects"
+  },
+  "light_switch_bedroom": {
+    "x": 1123.7254707261475,
+    "y": 1057.6957381518328,
+    "category": "Objects"
+  },
+  "light_switch_corridor": {
+    "x": 843.814667988197,
+    "y": 1023.2804757174783,
+    "category": "Objects"
+  },
+  "garage": {
+    "x": 442.90470013657387,
+    "y": 1086.1839067383287,
+    "category": "Rooms"
+  },
+  "corridor": {
+    "x": 885.1697583248178,
+    "y": 918.8963455874045,
+    "category": "Rooms"
+  },
+  "mailbox": {
+    "x": 772.8856718330953,
+    "y": 1601.766889690818,
+    "category": "Containers & Storage"
+  },
+  "moving_box": {
+    "x": 166.9862527107598,
+    "y": 1041.6283521601051,
+    "category": "Containers & Storage"
+  },
+  "lawn_chair_2": {
+    "x": 1052.6005903031134,
+    "y": 697.4826311725737,
+    "category": "Objects"
+  },
+  "paper_1": {
+    "x": 825.4598612690145,
+    "y": 766.3131812206336,
+    "category": "Objects"
+  },
+  "blanket": {
+    "x": 1109.7379361544172,
+    "y": 401.0146003464488,
+    "category": "Objects"
+  },
+  "coffee_table": {
+    "x": 1116.841181772867,
+    "y": 555.2292097411578,
+    "category": "Furniture & Fixtures"
+  }
+}

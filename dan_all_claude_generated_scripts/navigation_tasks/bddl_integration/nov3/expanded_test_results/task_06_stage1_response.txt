@@ -1,0 +1,10 @@
+```analysis
+Task type: hierarchical_navigation
+Waypoint order: fixed
+Navigation scale: hierarchical
+Reasoning: The task involves moving from the living room to the garage, which is a global navigation task, and then carefully navigating between the parked car and shelving units to reach the toolbox, which is a local navigation task. The order of waypoints is fixed as the robot must first reach the garage before navigating to the toolbox. Therefore, A* is suitable for the global navigation from the living room to the garage, and RRT is appropriate for the local navigation within the garage to avoid obstacles and reach the toolbox.
+```
+
+```answer
+ANSWER=['astar', 'rrt']
+```

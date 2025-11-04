@@ -1,0 +1,15 @@
+```analysis
+Task type: hierarchical_multi_room_multi_object
+Waypoints identified:
+  - Rooms: [kitchen, living_room]
+  - Objects: [refrigerator (kitchen), bottle_1 (kitchen), bottle_2 (kitchen), coffee_table (living_room)]
+Navigation segments:
+  - Inter-room (A*): [kitchen to living_room]
+  - Intra-room (RRT): [kitchen to refrigerator, refrigerator to kitchen, living_room to coffee_table]
+Waypoint order: fixed
+Reasoning: The task involves moving between two rooms (kitchen and living_room) and interacting with objects within those rooms. The order is fixed as the task specifies taking bottles from the refrigerator and placing them on the coffee table, then ensuring the refrigerator is closed. This requires both inter-room navigation (A*) and intra-room navigation (RRT) for precise object handling.
+```
+
+```answer
+ANSWER=['astar', 'rrt']
+```

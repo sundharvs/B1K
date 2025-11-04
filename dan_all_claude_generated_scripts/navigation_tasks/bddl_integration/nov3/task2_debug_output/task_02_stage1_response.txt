@@ -1,0 +1,10 @@
+```analysis
+Task type: hierarchical_navigation
+Waypoint order: fixed
+Navigation scale: hierarchical
+Reasoning: The task involves navigating from an indoor location to an outdoor location (mailbox) and then back to a specific location within a room (kitchen counter). This requires global navigation to reach the mailbox and then back to the kitchen, followed by local navigation within the kitchen to place the mail on the counter. The order of waypoints is fixed as the task specifies a sequence: go to the mailbox, collect the mail, and then go to the kitchen counter.
+```
+
+```answer
+ANSWER=['astar', 'rrt']
+```

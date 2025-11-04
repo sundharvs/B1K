@@ -1,0 +1,10 @@
+```analysis
+Task type: hierarchical_navigation
+Waypoint order: fixed
+Navigation scale: hierarchical
+Reasoning: The task requires navigating to the bedroom (global navigation) and then carefully approaching the nightstand (local navigation) while avoiding obstacles like the bed and dresser. This suggests a hierarchical approach where A* is used for global navigation to the bedroom, and RRT is used for local navigation within the bedroom to approach the nightstand carefully.
+```
+
+```answer
+ANSWER=['astar', 'rrt']
+```

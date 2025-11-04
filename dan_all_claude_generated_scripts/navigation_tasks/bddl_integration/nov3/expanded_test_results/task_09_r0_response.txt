@@ -1,0 +1,64 @@
+```python
+import numpy as np
+from planning_apis.milp_tsp import solve_sequence as solve_tsp
+from planning_apis.astar import solve_sequence as solve_astar
+
+def find_path(env, waypoint_positions):
+    '''
+    Find path for navigation task.
+
+    Args:
+        env: Environment object with:
+            - binary_map: (H, W) numpy array
+            - is_navigable(pos): Check if position is navigable
+            - x_min, x_max, y_min, y_max: Map bounds
+            - map_resolution: meters per pixel
+        waypoint_positions: Dict mapping waypoint names to (x, y) tuples
+
+    Returns:
+        path: (N, 2) numpy array of waypoints from start to goal
+    '''
+    # Extract the positions of the waypoints
+    waypoints = list(waypoint_positions.values())
+
+    # Solve the TSP to find the optimal order to visit all waypoints
+    try:
+        ordered_indices = solve_tsp(env, waypoints)
+    except Exception as e:
+        raise RuntimeError(f"Failed to solve TSP: {e}")
+
+    # Reorder waypoints according to the TSP solution
+    ordered_waypoints = [waypoints[i] for i in ordered_indices]
+
+    # Initialize the complete path
+    complete_path = []
+
+    # Plan path between each consecutive pair of waypoints using A* algorithm
+    for i in range(len(ordered_waypoints) - 1):
+        start = ordered_waypoints[i]
+        goal = ordered_waypoints[i + 1]
+        try:
+            segment_path = solve_astar(env, start=start, goal=goal)
+            complete_path.append(segment_path)
+        except Exception as e:
+            raise RuntimeError(f"Failed to solve path from {start} to {goal}: {e}")
+
+    # Concatenate all path segments into a single path
+    if complete_path:
+        final_path = np.vstack(complete_path)
+    else:
+        final_path = np.array([])
+
+    return final_path
+```
+
+### Explanation:
+1. **Waypoint Extraction**: We extract the positions of the waypoints from the `waypoint_positions` dictionary.
+
+2. **TSP Solution**: We use the `solve_tsp` function to determine the optimal order to visit all waypoints. This handles the ordering of waypoints to minimize the travel distance.
+
+3. **Path Planning with A***: For each consecutive pair of waypoints in the TSP solution, we use the `solve_astar` function to find the path between them. This ensures that the robot can navigate between waypoints while avoiding obstacles.
+
+4. **Path Concatenation**: We concatenate all the path segments using `np.vstack()` to form a complete path from the start to the final goal.
+
+5. **Error Handling**: We include error handling to catch and report any issues that arise during the TSP or A* path planning processes.

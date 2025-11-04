@@ -1,0 +1,94 @@
+You are generating Python code for HIERARCHICAL robot navigation. Write a complete, executable Python function that uses the selected planning APIs with hierarchical strategy.
+
+TASK:
+Take both bottles out of the fridge in the kitchen and put them on the coffee table in the living room, then make sure the fridge is closed.
+
+SELECTED APIS:
+astar, rrt
+
+WAYPOINT POSITIONS:
+{
+    'refrigerator': (-1.69, 17.94),  # in kitchen
+    'kitchen': (-7.11, 23.94),
+    'coffee_table': (19.21, 28.69),  # in living_room
+    'living_room': (12.78, 22.17),
+    '__start__': (13.46, -17.36),
+}
+
+ENVIRONMENT INFO:
+- Map bounds: x=[-46.6, 46.6], y=[-46.6, 46.6]
+- Map resolution: 0.05 m/pixel
+- Binary map available: env.binary_map (255=navigable, 0=obstacle)
+- Collision check: env.is_navigable((x, y)) → True/False
+
+REQUIRED IMPORTS:
+```python
+import numpy as np
+from planning_apis.astar import solve_sequence as solve_astar
+from planning_apis.rrt import solve_sequence as solve_rrt
+```
+
+HIERARCHICAL NAVIGATION GUIDANCE:
+Since you selected both A* and RRT, you should use:
+- **A*** for INTER-ROOM navigation (moving between rooms)
+- **RRT** for INTRA-ROOM navigation (approaching objects within a room)
+
+Pattern:
+1. Use A* to navigate from source room to destination room
+2. Use RRT to navigate from room entry point to specific object within that room
+3. Concatenate paths: np.vstack([astar_path, rrt_path[1:]])  # Remove duplicate connection point
+
+Example:
+    # Inter-room: Use A* to navigate to destination room
+    inter_room_path = solve_astar(env, start=source_room_pos, goal=dest_room_pos)
+
+    # Intra-room: Use RRT to approach object within room
+    intra_room_path = solve_rrt(env, start=inter_room_path[-1], goal=object_pos)
+
+    # Combine (remove duplicate point)
+    full_path = np.vstack([inter_room_path, intra_room_path[1:]])
+
+
+FUNCTION SIGNATURE:
+```python
+def find_path(env, waypoint_positions):
+    '''
+    Find path for hierarchical navigation task.
+
+    Args:
+        env: Environment object with:
+            - binary_map: (H, W) numpy array
+            - is_navigable(pos): Check if position is navigable
+            - x_min, x_max, y_min, y_max: Map bounds
+            - map_resolution: meters per pixel
+        waypoint_positions: Dict mapping waypoint names to (x, y) tuples
+
+    Returns:
+        path: (N, 2) numpy array of waypoints from start to goal
+    '''
+    # YOUR CODE HERE
+    pass
+```
+
+CODING GUIDELINES:
+1. Use **A*** for INTER-ROOM (room-to-room) navigation
+2. Use **RRT** for INTRA-ROOM (within-room object approach) navigation
+3. Concatenate paths using np.vstack() and avoid duplicating connection points
+4. Return final path as (N, 2) numpy array
+5. Add comments explaining inter-room vs intra-room segments
+6. Handle edge cases (waypoint not found, etc.)
+
+API USAGE CRITICAL RULES:
+**ALWAYS pass `env` as the FIRST argument to planning APIs!**
+
+```python
+# CORRECT usage:
+path1 = solve_astar(env, start=pos1, goal=pos2)  # ✓ env is first argument
+path2 = solve_rrt(env, start=pos2, goal=pos3)    # ✓ env is first argument
+
+# WRONG - DO NOT DO THIS:
+# path = solve_astar(start=pos1, goal=pos2, env=env)  # ✗ WRONG ORDER!
+# path = solve_rrt(pos1, pos2, env)                   # ✗ WRONG ORDER!
+```
+
+Generate the complete `find_path()` function inside a ```python code block:

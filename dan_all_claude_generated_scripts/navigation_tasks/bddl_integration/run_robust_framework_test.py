@@ -23,7 +23,7 @@ from bddl_nl_task_parser import parse_bddl_nl_task
 from unified_task_interface import UnifiedTaskSolver
 
 # Scene to use
-SCENE_DIR = "/datasets/behavior-1k-assets/scenes/Beechwood_1_int"
+SCENE_DIR = "/home/bchoe7/B1K/datasets/behavior-1k-assets/scenes/Beechwood_1_int"
 TASK_DATASET = Path(__file__).parent.parent / "task_dataset"
 TRACES_DIR = Path(__file__).parent / "execution_traces_robust"
 

@@ -1,0 +1,72 @@
+You are generating Python code for a robot navigation task. Write a complete, executable Python function that solves the task using the selected planning APIs.
+
+TASK:
+Bring the mail from the mailbox outside and put it on the coffee table in the living room, then make sure the mailbox is closed when you're done.
+
+SELECTED APIS:
+astar, rrt
+
+WAYPOINT POSITIONS:
+{
+    'mail': (-8.13, -32.16),
+    'mailbox': (-7.91, -33.54),
+    'coffee_table': (9.29, 18.79),
+    'living_room': (12.62, 22.34),
+}
+
+ENVIRONMENT INFO:
+- Map bounds: x=[-46.6, 46.6], y=[-46.6, 46.6]
+- Map resolution: 0.05 m/pixel
+- Binary map available: env.binary_map (255=navigable, 0=obstacle)
+- Collision check: env.is_navigable((x, y)) → True/False
+
+REQUIRED IMPORTS:
+```python
+import numpy as np
+from planning_apis.astar import solve_sequence as solve_astar
+from planning_apis.rrt import solve_sequence as solve_rrt
+```
+
+FUNCTION SIGNATURE:
+```python
+def find_path(env, waypoint_positions):
+    '''
+    Find path for navigation task.
+
+    Args:
+        env: Environment object with:
+            - binary_map: (H, W) numpy array
+            - is_navigable(pos): Check if position is navigable
+            - x_min, x_max, y_min, y_max: Map bounds
+            - map_resolution: meters per pixel
+        waypoint_positions: Dict mapping waypoint names to (x, y) tuples
+
+    Returns:
+        path: (N, 2) numpy array of waypoints from start to goal
+    '''
+    # YOUR CODE HERE
+    pass
+```
+
+CODING GUIDELINES:
+1. Use the selected APIs (astar, rrt)
+2. Handle waypoint ordering if needed (TSP for flexible order)
+3. Concatenate paths from multiple segments using np.vstack()
+4. Return final path as (N, 2) numpy array
+5. Add error handling for edge cases
+6. Include brief comments explaining strategy
+
+API USAGE EXAMPLES:
+**CRITICAL**: Always pass `env` as the FIRST argument to planning APIs!
+
+```python
+# Correct usage:
+path1 = solve_astar(env, start=pos1, goal=pos2)
+path2 = solve_rrt(env, start=pos2, goal=pos3)
+
+# WRONG - DO NOT DO THIS:
+# path = solve_astar(env.binary_map, start=pos1, goal=pos2)  # WRONG!
+# path = solve_rrt(env.binary_map, start=pos1, goal=pos2)    # WRONG!
+```
+
+Generate the complete `find_path()` function inside a ```python code block:

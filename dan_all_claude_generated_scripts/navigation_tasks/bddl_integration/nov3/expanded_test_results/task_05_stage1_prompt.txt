@@ -1,0 +1,294 @@
+You are an expert robotics path planning system. Analyze the following navigation task and choose the appropriate planning APIs.
+
+TASK:
+Go to the kitchen area, then navigate precisely to the refrigerator door handle while avoiding the kitchen island and counter.
+
+AVAILABLE LOCATIONS:
+Rooms: bedroom, corridor, driveway, garage, garden, kitchen, laundry_room, living_room
+Objects: refrigerator, fireplace, bed, kitchen_cabinet, car, hamper, washing_machine, recycling_bin, bottle_1, bottle_2, mail, sack, tomato, milk_carton, newspaper, lawn_chair_1, wheelbarrow, plywood_1, plywood_2, plywood_3...
+
+Available Planning APIs:
+======================================================================
+
+**MILP_TSP**:
+MILP-based TSP (Traveling Salesman Problem) solver for TASK SCHEDULING.
+Purpose: Find OPTIMAL VISIT ORDER for waypoints (not path planning!).
+Input: List of waypoint positions [(x1,y1), (x2,y2), ...], start_idx
+Output: List of waypoint indices in optimal visit order [0, 3, 1, 2, ...]
+Best for: Tasks where visit order is FLEXIBLE (e.g., "collect all items", "visit all rooms")
+NOT for: Tasks with FIXED order (e.g., "go to A then B then C")
+Computational complexity: O(2^n) optimal, but fast up to ~20 waypoints with Gurobi
+Usage: from planning_apis.milp_tsp import solve_sequence as solve_tsp
+Example:
+    waypoints = [(x1,y1), (x2,y2), (x3,y3)]
+    optimal_order = solve_tsp(waypoints, start_idx=0)  # Returns [0, 2, 1]
+    ordered_waypoints = [waypoints[i] for i in optimal_order]
+
+
+**ASTAR**:
+A* grid-based path planner for GLOBAL NAVIGATION between rooms.
+Purpose: Find collision-free path between two points on the map.
+Input: start (x,y), goal (x,y), env (with binary_map, is_navigable method)
+Output: (N, 2) numpy array of waypoints forming collision-free path
+Best for: Medium-range navigation (room to room), static obstacles
+NOT for: Local refinement within a room (use RRT instead)
+Computational complexity: O(n log n) where n is number of grid cells
+Usage: from planning_apis.astar import solve_sequence as solve_astar
+Example:
+    path = solve_astar(env, start=(0, 0), goal=(10, 5))
+    # IMPORTANT: env must be the FIRST argument
+    # Returns: array([[0, 0], [1, 0], [2, 1], ..., [10, 5]])
+
+
+**RRT**:
+RRT (Rapidly-exploring Random Tree) for SAMPLING-BASED NAVIGATION.
+Purpose: Navigate using sampling-based approach, good for complex environments.
+Input: env (environment object), start (x,y), goal (x,y)
+Output: (N, 2) numpy array of waypoints forming path
+Best for: Medium to long-range navigation, complex obstacle environments
+Computational complexity: O(n) where n is number of samples
+Usage: from planning_apis.rrt import solve_sequence as solve_rrt
+Example:
+    # RRT can handle both local and global navigation
+    path = solve_rrt(env, start=(0, 0), goal=(10, 5))
+    # IMPORTANT: env must be the FIRST argument
+    # Returns: array([[0, 0], [0.5, 0.3], [1.2, 0.8], ..., [10, 5]])
+
+
+**STRAIGHT_LINE**:
+Simple straight-line path (baseline).
+Purpose: Direct line from start to goal (no obstacle avoidance).
+Input: start (x,y), goal (x,y)
+Output: (2, 2) numpy array with [start, goal]
+Best for: Testing, simple cases with no obstacles, or as fallback
+NOT for: Real navigation with obstacles
+Computational complexity: O(1)
+Usage: from planning_apis.straight_line import solve_sequence as solve_straight
+Example:
+    path = solve_straight(start=(0, 0), goal=(10, 5))
+    # Returns: array([[0, 0], [10, 5]])
+
+
+**RRT_STAR**:
+RRT* (RRT-star) - Optimal sampling-based path planner.
+Purpose: Find asymptotically optimal paths in complex environments.
+Input: start (x,y), goal (x,y), env (with is_navigable method)
+Output: (N, 2) numpy array of waypoints forming near-optimal path
+Best for: Complex obstacle environments, when path quality matters more than planning time
+Advantages over RRT: Rewiring creates better paths, converges to optimal solution
+NOT for: Real-time planning (slower than RRT), simple environments (use A* instead)
+Computational complexity: O(n log n) where n is number of samples
+Usage: from planning_apis.rrt_star import solve_sequence as solve_rrt_star
+Example:
+    path = solve_rrt_star(start=(0, 0), goal=(10, 5), env=env, max_iterations=5000)
+    # Returns: optimized path with rewiring
+
+
+**PRM**:
+PRM (Probabilistic Roadmap) - Multi-query sampling-based planner.
+Purpose: Build reusable roadmap for multiple planning queries in same environment.
+Input: env (for roadmap building), start (x,y), goal (x,y) for queries
+Output: (N, 2) numpy array of waypoints through pre-built roadmap
+Best for: Multiple queries in same environment, complex spaces, repeated navigation
+Advantages: Amortizes cost over multiple queries, good for static environments
+NOT for: Single queries (use RRT/A*), dynamic environments
+Computational complexity: O(n^2) for building roadmap, O(k log k) per query
+Usage: from planning_apis.prm import solve_sequence as solve_prm
+Example:
+    # Build roadmap once
+    roadmap = build_roadmap(env, num_samples=1000)
+    # Use for multiple queries
+    path1 = solve_prm(env, start=pos1, goal=pos2, roadmap=roadmap)
+    path2 = solve_prm(env, start=pos3, goal=pos4, roadmap=roadmap)
+
+
+**POTENTIAL_FIELDS**:
+Artificial Potential Fields - Reactive gradient-based planner.
+Purpose: Real-time reactive navigation using attractive and repulsive forces.
+Input: start (x,y), goal (x,y), env (with obstacles and is_navigable)
+Output: (N, 2) numpy array of smooth trajectory following force gradients
+Best for: Real-time reactive navigation, smooth trajectories, dynamic obstacles
+Advantages: Fast, smooth paths, intuitive, good for local navigation
+Limitations: Can get stuck in local minima, not complete, may fail even if path exists
+NOT for: Guaranteed completeness, complex cluttered environments with many local minima
+Computational complexity: O(k*m) where k is iterations, m is obstacles
+Usage: from planning_apis.potential_fields import solve_sequence as solve_potential_fields
+Example:
+    path = solve_potential_fields(
+        env, start=(0,0), goal=(10,5),
+        k_att=1.0,      # Attractive gain
+        k_rep=10.0,     # Repulsive gain
+        d_influence=2.0 # Obstacle influence distance
+    )
+
+
+
+======================================================================
+Common Use Case Patterns:
+======================================================================
+
+**fixed_order_navigation**:
+
+Task: Navigate through waypoints in FIXED order (e.g., "Go to A, then B, then C")
+APIs to use: A* (or RRT for local refinement)
+Strategy:
+    1. Waypoints already in correct order
+    2. For each consecutive pair, use A* to find path
+    3. Optionally use RRT for local refinement at each waypoint
+Example code structure:
+    paths = []
+    for i in range(len(waypoints) - 1):
+        path = solve_astar(waypoints[i], waypoints[i+1], env)
+        paths.append(path)
+    full_path = concatenate(paths)
+
+
+**flexible_order_collection**:
+
+Task: Visit multiple locations with FLEXIBLE order (e.g., "Collect all bottles", "Visit all rooms")
+APIs to use: MILP TSP + A* (+ optional RRT)
+Strategy:
+    1. Use MILP TSP to find optimal visit order
+    2. Use A* to plan paths between ordered waypoints
+    3. Optionally use RRT for local approach at each waypoint
+Example code structure:
+    # Step 1: Optimize order
+    optimal_order = solve_tsp(waypoint_positions, start_idx=0)
+    ordered_waypoints = [waypoint_positions[i] for i in optimal_order]
+
+    # Step 2: Plan paths
+    paths = []
+    for i in range(len(ordered_waypoints) - 1):
+        path = solve_astar(ordered_waypoints[i], ordered_waypoints[i+1], env)
+        paths.append(path)
+
+    full_path = concatenate(paths)
+
+
+**hierarchical_navigation**:
+
+Task: Navigate to general area, then precise location (e.g., "Go to kitchen, then to fridge")
+APIs to use: A* (global) + RRT (local)
+Strategy:
+    1. Use A* to navigate to room/area
+    2. Use RRT to navigate within room to specific object
+Example code structure:
+    # Step 1: Global navigation to kitchen area
+    kitchen_entry = (kitchen_x, kitchen_y)  # Entry point of kitchen
+    global_path = solve_astar(start, kitchen_entry, env)
+
+    # Step 2: Local navigation within kitchen to fridge
+    fridge_pos = (fridge_x, fridge_y)
+    local_path = solve_rrt(
+        start=kitchen_entry,
+        goal=fridge_pos,
+        bounds={'x_min': kitchen_bounds...},
+        collision_fn=lambda p: not env.is_navigable(p)
+    )
+
+    full_path = concatenate([global_path, local_path])
+
+
+**multi_query_navigation**:
+
+Task: Multiple navigation queries in same environment (e.g., "Patrol between 5 checkpoints repeatedly")
+APIs to use: PRM
+Strategy:
+    1. Build roadmap once at beginning
+    2. Use roadmap for all subsequent queries
+    3. Amortize roadmap building cost over many queries
+Example code structure:
+    # Build roadmap once (expensive, but reusable)
+    roadmap = build_roadmap(env, num_samples=1000, k_neighbors=10)
+
+    # Use for multiple queries (cheap)
+    paths = []
+    for i in range(len(waypoints) - 1):
+        path = solve_prm(
+            env,
+            start=waypoints[i],
+            goal=waypoints[i+1],
+            roadmap=roadmap  # Reuse roadmap
+        )
+        paths.append(path)
+
+    full_path = concatenate(paths)
+
+
+**optimal_path_quality**:
+
+Task: Find near-optimal path when quality matters (e.g., "Find shortest path through complex warehouse")
+APIs to use: RRT* or PRM
+Strategy:
+    1. Use RRT* for single query with path optimization
+    2. Or use PRM with dense sampling for high-quality roadmap
+Example code structure:
+    # Option 1: RRT* with many iterations
+    path = solve_rrt_star(
+        env,
+        start=start_pos,
+        goal=goal_pos,
+        max_iterations=10000,  # More iterations = better quality
+        rewire_radius=1.5
+    )
+
+    # Option 2: Dense PRM
+    roadmap = build_roadmap(env, num_samples=5000, k_neighbors=15)
+    path = solve_prm(env, start=start_pos, goal=goal_pos, roadmap=roadmap)
+
+
+**reactive_navigation**:
+
+Task: Fast reactive navigation with smooth trajectories (e.g., "Follow person", "Avoid moving obstacles")
+APIs to use: Potential Fields
+Strategy:
+    1. Use attractive force toward goal
+    2. Use repulsive forces from obstacles
+    3. Tune gains for smooth behavior
+Example code structure:
+    path = solve_potential_fields(
+        env,
+        start=current_position,
+        goal=target_position,
+        k_att=1.0,        # Attractive gain (higher = stronger pull to goal)
+        k_rep=10.0,       # Repulsive gain (higher = stronger push from obstacles)
+        d_influence=2.0,  # Obstacle influence distance
+        step_size=0.1,    # Smaller = smoother but slower
+        goal_tolerance=0.3
+    )
+
+    # Note: May get stuck in local minima - use escape mechanism
+
+
+
+
+ANALYSIS STEPS:
+1. Determine if waypoint order is FIXED or FLEXIBLE
+   - Fixed: "Go to A then B then C" → Don't use TSP
+   - Flexible: "Collect all items", "Visit all rooms" → Use TSP
+
+2. Determine navigation scale:
+   - Global (room to room) → Use A*
+   - Local (within room) → Use RRT
+   - Both → Use A* then RRT
+
+3. Choose 1-3 APIs that best solve this task
+
+OUTPUT FORMAT:
+Provide your analysis and API selection in this format:
+
+```analysis
+Task type: [fixed_order_navigation | flexible_order_collection | hierarchical_navigation]
+Waypoint order: [fixed | flexible]
+Navigation scale: [global | local | hierarchical]
+Reasoning: [Your reasoning for API choices]
+```
+
+```answer
+ANSWER=['api1', 'api2']
+```
+
+Example outputs:
+- Fixed order task → ANSWER=['astar']
+- Flexible order collection → ANSWER=['milp_tsp', 'astar']
+- Hierarchical navigation → ANSWER=['astar', 'rrt']

@@ -1,0 +1,58 @@
+```python
+import numpy as np
+from planning_apis.astar import solve_sequence as solve_astar
+from planning_apis.rrt import solve_sequence as solve_rrt
+
+def find_path(env, waypoint_positions):
+    '''
+    Find path for hierarchical navigation task.
+
+    Args:
+        env: Environment object with:
+            - binary_map: (H, W) numpy array
+            - is_navigable(pos): Check if position is navigable
+            - x_min, x_max, y_min, y_max: Map bounds
+            - map_resolution: meters per pixel
+        waypoint_positions: Dict mapping waypoint names to (x, y) tuples
+
+    Returns:
+        path: (N, 2) numpy array of waypoints from start to goal
+    '''
+    # Extract waypoint positions
+    start_pos = waypoint_positions['__start__']
+    refrigerator_pos = waypoint_positions['refrigerator']
+    kitchen_pos = waypoint_positions['kitchen']
+    coffee_table_pos = waypoint_positions['coffee_table']
+    living_room_pos = waypoint_positions['living_room']
+
+    # Inter-room navigation: Start to Kitchen
+    path_to_kitchen = solve_astar(env, start=start_pos, goal=kitchen_pos)
+
+    # Intra-room navigation: Kitchen to Refrigerator
+    path_to_refrigerator = solve_rrt(env, start=path_to_kitchen[-1], goal=refrigerator_pos)
+
+    # Inter-room navigation: Kitchen to Living Room
+    path_to_living_room = solve_astar(env, start=kitchen_pos, goal=living_room_pos)
+
+    # Intra-room navigation: Living Room to Coffee Table
+    path_to_coffee_table = solve_rrt(env, start=path_to_living_room[-1], goal=coffee_table_pos)
+
+    # Combine paths
+    full_path = np.vstack([
+        path_to_kitchen,
+        path_to_refrigerator[1:],  # Remove duplicate connection point
+        path_to_living_room[1:],   # Remove duplicate connection point
+        path_to_coffee_table[1:]   # Remove duplicate connection point
+    ])
+
+    return full_path
+```
+
+### Explanation:
+1. **Inter-room Navigation**: We use A* to navigate between rooms. This is done from the starting position to the kitchen and then from the kitchen to the living room.
+
+2. **Intra-room Navigation**: We use RRT to approach specific objects within a room. This is done to move from the kitchen entry point to the refrigerator and from the living room entry point to the coffee table.
+
+3. **Path Concatenation**: We concatenate the paths using `np.vstack()` while ensuring that we do not duplicate the connection points between segments.
+
+4. **Return**: The function returns the full path as an `(N, 2)` numpy array, which represents the sequence of waypoints from the start to the goal.

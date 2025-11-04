@@ -1,0 +1,60 @@
+```python
+import numpy as np
+from planning_apis.milp_tsp import solve_sequence as solve_tsp
+from planning_apis.astar import solve_sequence as solve_astar
+
+def find_path(env, waypoint_positions):
+    '''
+    Find path for navigation task.
+
+    Args:
+        env: Environment object with:
+            - binary_map: (H, W) numpy array
+            - is_navigable(pos): Check if position is navigable
+            - x_min, x_max, y_min, y_max: Map bounds
+            - map_resolution: meters per pixel
+        waypoint_positions: Dict mapping waypoint names to (x, y) tuples
+
+    Returns:
+        path: (N, 2) numpy array of waypoints from start to goal
+    '''
+    # Define the waypoints for the task
+    waypoints = ['bedroom', 'kitchen', 'living_room', 'recycling_bin']
+    
+    # Extract positions for the waypoints
+    positions = [waypoint_positions[wp] for wp in waypoints]
+    
+    # Solve the Traveling Salesman Problem to find the most efficient order
+    try:
+        ordered_indices = solve_tsp(env, positions)
+    except Exception as e:
+        raise RuntimeError(f"Failed to solve TSP: {e}")
+    
+    # Reorder the waypoints according to the TSP solution
+    ordered_positions = [positions[i] for i in ordered_indices]
+    
+    # Initialize the complete path
+    complete_path = np.empty((0, 2), dtype=float)
+    
+    # Plan paths between each consecutive pair of waypoints using A* algorithm
+    for i in range(len(ordered_positions) - 1):
+        start = ordered_positions[i]
+        goal = ordered_positions[i + 1]
+        
+        try:
+            segment_path = solve_astar(env, start=start, goal=goal)
+        except Exception as e:
+            raise RuntimeError(f"Failed to solve path from {start} to {goal}: {e}")
+        
+        # Concatenate the segment path to the complete path
+        complete_path = np.vstack((complete_path, segment_path))
+    
+    return complete_path
+```
+
+### Explanation:
+1. **Waypoint Definition**: The waypoints are defined as a list of room names and the recycling bin.
+2. **TSP Solution**: The `solve_tsp` function is used to determine the most efficient order to visit the waypoints.
+3. **Path Planning**: For each consecutive pair of waypoints in the TSP solution, the `solve_astar` function is used to find the path.
+4. **Path Concatenation**: The paths between waypoints are concatenated using `np.vstack()` to form the complete path.
+5. **Error Handling**: Exceptions are caught and raised with informative messages if TSP or A* fails.
