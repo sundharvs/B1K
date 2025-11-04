@@ -1,0 +1,7 @@
+# Navigation-Heavy BDDL Tasks
+# Total found: 1
+
+1. unpacking_recreational_vehicle_for_trip
+   Rooms (2): garden, garage
+   Goal rooms: garage
+

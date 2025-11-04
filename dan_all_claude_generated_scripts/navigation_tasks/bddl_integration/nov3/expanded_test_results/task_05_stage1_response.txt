@@ -1,0 +1,10 @@
+```analysis
+Task type: hierarchical_navigation
+Waypoint order: fixed
+Navigation scale: hierarchical
+Reasoning: The task requires navigating to a general area (the kitchen) and then precisely to a specific object (the refrigerator door handle) while avoiding obstacles like the kitchen island and counter. This involves both global navigation to reach the kitchen and local navigation within the kitchen to approach the refrigerator handle. Therefore, a hierarchical approach using A* for global navigation to the kitchen and RRT for local navigation within the kitchen is appropriate.
+```
+
+```answer
+ANSWER=['astar', 'rrt']
+```

@@ -1,0 +1,52 @@
+```python
+import numpy as np
+from planning_apis.prm import solve_sequence as solve_prm
+from planning_apis.prm import build_roadmap
+
+def find_path(env, waypoint_positions):
+    '''
+    Find path for navigation task.
+
+    Args:
+        env: Environment object with:
+            - binary_map: (H, W) numpy array
+            - is_navigable(pos): Check if position is navigable
+            - x_min, x_max, y_min, y_max: Map bounds
+            - map_resolution: meters per pixel
+        waypoint_positions: Dict mapping waypoint names to (x, y) tuples
+
+    Returns:
+        path: (N, 2) numpy array of waypoints from start to goal
+    '''
+    # Define the patrol sequence
+    patrol_sequence = ['garage', 'bedroom', 'living_room', 'bedroom', 'garage']
+    
+    # Ensure all waypoints are navigable
+    for waypoint in patrol_sequence:
+        if not env.is_navigable(waypoint_positions[waypoint]):
+            raise ValueError(f"Waypoint {waypoint} at {waypoint_positions[waypoint]} is not navigable.")
+    
+    # Build the roadmap for the environment
+    roadmap = build_roadmap(env)
+    
+    # Initialize the complete path
+    complete_path = np.empty((0, 2))
+    
+    # Perform 3 patrol loops
+    for _ in range(3):
+        # Solve the path for the current patrol sequence
+        path = solve_prm(env, roadmap, [waypoint_positions[wp] for wp in patrol_sequence])
+        
+        # Concatenate the path to the complete path
+        complete_path = np.vstack((complete_path, path))
+    
+    return complete_path
+```
+
+### Explanation:
+1. **Patrol Sequence**: The patrol sequence is defined to visit the garage, bedroom, and living room in a loop. The sequence is repeated to complete 3 patrol loops.
+2. **Navigability Check**: Before planning, the function checks if each waypoint in the patrol sequence is navigable using `env.is_navigable()`.
+3. **Roadmap Construction**: A roadmap is built using `build_roadmap(env)`, which is used for planning paths between waypoints.
+4. **Path Planning**: The `solve_prm` function is used to find a path through the patrol sequence. This function takes the environment, roadmap, and a list of waypoint positions.
+5. **Path Concatenation**: The paths from each patrol loop are concatenated using `np.vstack()` to form a complete path.
+6. **Error Handling**: If any waypoint is not navigable, a `ValueError` is raised to handle this edge case.

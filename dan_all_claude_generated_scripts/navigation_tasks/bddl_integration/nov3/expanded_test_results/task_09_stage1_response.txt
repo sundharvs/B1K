@@ -1,0 +1,10 @@
+```analysis
+Task type: flexible_order_collection
+Waypoint order: flexible
+Navigation scale: global
+Reasoning: The task requires visiting all rooms in the house to turn off light switches, which implies a flexible order of visiting the rooms. The goal is to find the shortest route that visits all rooms, making it a classic Traveling Salesman Problem (TSP). Therefore, MILP_TSP is suitable for determining the optimal visit order. Since the navigation is between different rooms, A* is appropriate for planning the paths between the ordered waypoints, ensuring collision-free navigation in a static environment.
+```
+
+```answer
+ANSWER=['milp_tsp', 'astar']
+```

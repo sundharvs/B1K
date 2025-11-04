@@ -1,0 +1,241 @@
+[
+  {
+    "task_id": 1,
+    "task_description": "Take both bottles out of the fridge in the kitchen and put them on the coffee table in the living room, then make sure the fridge is closed.",
+    "waypoints": [
+      "refrigerator",
+      "kitchen",
+      "coffee_table",
+      "coffee_table",
+      "living_room"
+    ],
+    "success": true,
+    "num_rounds": 1,
+    "selected_apis": [
+      "astar",
+      "rrt"
+    ],
+    "expected_apis": "astar (fixed order navigation)",
+    "path_length": 40.32264801965064,
+    "execution_time": 19.216142654418945,
+    "error_log": []
+  },
+  {
+    "task_id": 2,
+    "task_description": "Bring the mail from the mailbox outside and put it on the coffee table in the living room, then make sure the mailbox is closed when you're done.",
+    "waypoints": [
+      "mail",
+      "mailbox",
+      "coffee_table",
+      "coffee_table",
+      "living_room"
+    ],
+    "success": true,
+    "num_rounds": 2,
+    "selected_apis": [
+      "astar",
+      "rrt"
+    ],
+    "expected_apis": "astar (fixed order navigation)",
+    "path_length": 211.4442184394399,
+    "execution_time": 111.18540167808533,
+    "error_log": [
+      "Round 1: ValueError: RRT failed to find path within 10000 iterations\nTraceback (most recent call last):\n  File \"/home/bchoe7/B1K/dan_all_claude_generated_scripts/navigation_tasks/bddl_integration/nov3/llm_code_synthesizer.py\", line 393, in _execute_generated_code\n    path = func(self.env, waypoint_positions)\n  File \"<string>\", line 37, in find_path\n  File \"/home/bchoe7/B1K/dan_all_claude_generated_scripts/navigation_tasks/bddl_integration/nov3/planning_apis/rrt.py\", line 256, in solve_sequence\n    raise ValueError(f\"RRT failed to find path within {max_iterations} iterations\")\nValueError: RRT failed to find path within 10000 iterations\n"
+    ]
+  },
+  {
+    "task_id": 3,
+    "task_description": "Go to the garage, take the sack with the tomato and the carton of milk out of the car, bring them to the kitchen, put both the tomato and the milk into the refrigerator, and make sure both the car and the refrigerator are closed when you're done.",
+    "waypoints": [
+      "garage",
+      "sack",
+      "tomato",
+      "car",
+      "kitchen",
+      "refrigerator"
+    ],
+    "success": false,
+    "num_rounds": 5,
+    "selected_apis": [
+      "astar",
+      "rrt"
+    ],
+    "expected_apis": "astar (global) + rrt (local refinement at car and fridge)",
+    "path_length": null,
+    "execution_time": 143.68807554244995,
+    "error_log": [
+      "Round 1: ValueError: RRT failed to find path within 10000 iterations\nTraceback (most recent call last):\n  File \"/home/bchoe7/B1K/dan_all_claude_generated_scripts/navigation_tasks/bddl_integration/nov3/llm_code_synthesizer.py\", line 393, in _execute_generated_code\n    path = func(self.env, waypoint_positions)\n  File \"<string>\", line 43, in find_path\n  File \"/home/bchoe7/B1K/dan_all_claude_generated_scripts/navigation_tasks/bddl_integration/nov3/planning_apis/rrt.py\", line 256, in solve_sequence\n    raise ValueError(f\"RRT failed to find path within {max_iterations} iterations\")\nValueError: RRT failed to find path within 10000 iterations\n",
+      "Round 2: ValueError: Goal position is in obstacle: (1148, 633)\nTraceback (most recent call last):\n  File \"<string>\", line 44, in find_path\n  File \"/home/bchoe7/B1K/dan_all_claude_generated_scripts/navigation_tasks/bddl_integration/nov3/planning_apis/rrt.py\", line 256, in solve_sequence\n    raise ValueError(f\"RRT failed to find path within {max_iterations} iterations\")\nValueError: RRT failed to find path within 20000 iterations\n\nDuring handling of the above exception, another exception occurred:\n\nTraceback (most recent call last):\n  File \"/home/bchoe7/B1K/dan_all_claude_generated_scripts/navigation_tasks/bddl_integration/nov3/llm_code_synthesizer.py\", line 393, in _execute_generated_code\n    path = func(self.env, waypoint_positions)\n  File \"<string>\", line 53, in find_path\n  File \"/home/bchoe7/B1K/dan_all_claude_generated_scripts/navigation_tasks/bddl_integration/nov3/planning_apis/astar.py\", line 154, in solve_sequence\n    raise ValueError(f\"Goal position is in obstacle: {goal_pixel}\")\nValueError: Goal position is in obstacle: (1148, 633)\n",
+      "Round 3: ValueError: Goal position is in obstacle: (-14.894828541579512, -10.852377687164097)\nTraceback (most recent call last):\n  File \"/home/bchoe7/B1K/dan_all_claude_generated_scripts/navigation_tasks/bddl_integration/nov3/llm_code_synthesizer.py\", line 393, in _execute_generated_code\n    path = func(self.env, waypoint_positions)\n  File \"<string>\", line 41, in find_path\nValueError: Goal position is in obstacle: (-14.894828541579512, -10.852377687164097)\n",
+      "Round 4: ValueError: No navigable position found near (-14.894828541579512, -10.852377687164097)\nTraceback (most recent call last):\n  File \"/home/bchoe7/B1K/dan_all_claude_generated_scripts/navigation_tasks/bddl_integration/nov3/llm_code_synthesizer.py\", line 393, in _execute_generated_code\n    path = func(self.env, waypoint_positions)\n  File \"<string>\", line 62, in find_path\n  File \"<string>\", line 24, in find_nearest_navigable\nValueError: No navigable position found near (-14.894828541579512, -10.852377687164097)\n",
+      "Round 5: ValueError: No path found from start to goal\nTraceback (most recent call last):\n  File \"<string>\", line 72, in find_path\n  File \"/home/bchoe7/B1K/dan_all_claude_generated_scripts/navigation_tasks/bddl_integration/nov3/planning_apis/astar.py\", line 257, in solve_sequence\n    raise ValueError(\"No path found from start to goal\")\nValueError: No path found from start to goal\n\nDuring handling of the above exception, another exception occurred:\n\nTraceback (most recent call last):\n  File \"/home/bchoe7/B1K/dan_all_claude_generated_scripts/navigation_tasks/bddl_integration/nov3/llm_code_synthesizer.py\", line 393, in _execute_generated_code\n    path = func(self.env, waypoint_positions)\n  File \"<string>\", line 84, in find_path\n  File \"/home/bchoe7/B1K/dan_all_claude_generated_scripts/navigation_tasks/bddl_integration/nov3/planning_apis/astar.py\", line 257, in solve_sequence\n    raise ValueError(\"No path found from start to goal\")\nValueError: No path found from start to goal\n"
+    ]
+  },
+  {
+    "task_id": 4,
+    "task_description": "Navigate to the bedroom, then carefully approach the nightstand and pick up the book, being careful not to bump into the bed or dresser.",
+    "waypoints": [
+      "bedroom",
+      "bed",
+      "car"
+    ],
+    "success": false,
+    "num_rounds": 5,
+    "selected_apis": [
+      "astar",
+      "rrt"
+    ],
+    "expected_apis": "astar (to bedroom) + rrt (local approach to nightstand)",
+    "path_length": null,
+    "execution_time": 48.214523792266846,
+    "error_log": [
+      "Round 1: Function returned None",
+      "Round 2: Function returned None",
+      "Round 3: Function returned None",
+      "Round 4: Function returned None",
+      "Round 5: Function returned None"
+    ]
+  },
+  {
+    "task_id": 5,
+    "task_description": "Go to the kitchen area, then navigate precisely to the refrigerator door handle while avoiding the kitchen island and counter.",
+    "waypoints": [
+      "kitchen",
+      "refrigerator",
+      "kitchen_counter"
+    ],
+    "success": true,
+    "num_rounds": 1,
+    "selected_apis": [
+      "astar",
+      "rrt"
+    ],
+    "expected_apis": "astar (to kitchen) + rrt (precise approach to fridge handle)",
+    "path_length": 10.541825854510805,
+    "execution_time": 23.945058584213257,
+    "error_log": []
+  },
+  {
+    "task_id": 6,
+    "task_description": "Move from the living room to the garage, then carefully navigate between the parked car and shelving units to reach the toolbox in the far corner.",
+    "waypoints": [
+      "living_room",
+      "garage",
+      "car"
+    ],
+    "success": false,
+    "num_rounds": 5,
+    "selected_apis": [
+      "astar",
+      "rrt"
+    ],
+    "expected_apis": "astar (to garage) + rrt (complex local navigation around obstacles)",
+    "path_length": null,
+    "execution_time": 148.4834427833557,
+    "error_log": [
+      "Round 1: Path has wrong shape (0,), expected (N, 2)",
+      "Round 2: Path too short: 0 waypoints",
+      "Round 3: Path too short: 0 waypoints",
+      "Round 4: Path too short: 0 waypoints",
+      "Round 5: Path too short: 0 waypoints"
+    ]
+  },
+  {
+    "task_id": 7,
+    "task_description": "Pick up all the pieces of paper from different rooms (bedroom, kitchen, living room) and put them into the recycling bin. Visit rooms in the most efficient order.",
+    "waypoints": [
+      "bedroom",
+      "bed",
+      "kitchen",
+      "living_room",
+      "recycling_bin"
+    ],
+    "success": true,
+    "num_rounds": 2,
+    "selected_apis": [
+      "milp_tsp",
+      "astar"
+    ],
+    "expected_apis": "milp_tsp (order optimization) + astar (paths between rooms)",
+    "path_length": 172.86652342099552,
+    "execution_time": 62.357726097106934,
+    "error_log": [
+      "Round 1: RuntimeError: Failed to solve TSP: object of type 'Nov3PlanningEnv' has no len()\nTraceback (most recent call last):\n  File \"<string>\", line 28, in find_path\n  File \"/home/bchoe7/B1K/dan_all_claude_generated_scripts/navigation_tasks/bddl_integration/nov3/planning_apis/milp_tsp.py\", line 227, in solve_sequence\n    if len(waypoints) <= 1:\nTypeError: object of type 'Nov3PlanningEnv' has no len()\n\nDuring handling of the above exception, another exception occurred:\n\nTraceback (most recent call last):\n  File \"/home/bchoe7/B1K/dan_all_claude_generated_scripts/navigation_tasks/bddl_integration/nov3/llm_code_synthesizer.py\", line 393, in _execute_generated_code\n    path = func(self.env, waypoint_positions)\n  File \"<string>\", line 30, in find_path\nRuntimeError: Failed to solve TSP: object of type 'Nov3PlanningEnv' has no len()\n"
+    ]
+  },
+  {
+    "task_id": 8,
+    "task_description": "Collect all dirty clothes from the bedroom hamper, bathroom floor, and laundry room, and put them into the washing machine. Minimize total travel distance.",
+    "waypoints": [
+      "bedroom",
+      "bed",
+      "hamper",
+      "laundry_room",
+      "washing_machine"
+    ],
+    "success": true,
+    "num_rounds": 3,
+    "selected_apis": [
+      "milp_tsp",
+      "astar",
+      "rrt"
+    ],
+    "expected_apis": "milp_tsp (optimal collection order) + astar",
+    "path_length": 94.70490289217435,
+    "execution_time": 47.557293176651,
+    "error_log": [
+      "Round 1: KeyError: 'bathroom_floor'\nTraceback (most recent call last):\n  File \"/home/bchoe7/B1K/dan_all_claude_generated_scripts/navigation_tasks/bddl_integration/nov3/llm_code_synthesizer.py\", line 393, in _execute_generated_code\n    path = func(self.env, waypoint_positions)\n  File \"<string>\", line 24, in find_path\nKeyError: 'bathroom_floor'\n",
+      "Round 2: RuntimeError: Failed to solve TSP: object of type 'Nov3PlanningEnv' has no len()\nTraceback (most recent call last):\n  File \"<string>\", line 30, in find_path\n  File \"/home/bchoe7/B1K/dan_all_claude_generated_scripts/navigation_tasks/bddl_integration/nov3/planning_apis/milp_tsp.py\", line 227, in solve_sequence\n    if len(waypoints) <= 1:\nTypeError: object of type 'Nov3PlanningEnv' has no len()\n\nDuring handling of the above exception, another exception occurred:\n\nTraceback (most recent call last):\n  File \"/home/bchoe7/B1K/dan_all_claude_generated_scripts/navigation_tasks/bddl_integration/nov3/llm_code_synthesizer.py\", line 393, in _execute_generated_code\n    path = func(self.env, waypoint_positions)\n  File \"<string>\", line 32, in find_path\nRuntimeError: Failed to solve TSP: object of type 'Nov3PlanningEnv' has no len()\n"
+    ]
+  },
+  {
+    "task_id": 9,
+    "task_description": "Turn off all the light switches in every room of the house (bedroom, kitchen, living room, bathroom, garage, garden). Find the shortest route that visits all rooms.",
+    "waypoints": [
+      "bedroom",
+      "bed",
+      "kitchen",
+      "living_room",
+      "garage",
+      "garden"
+    ],
+    "success": true,
+    "num_rounds": 3,
+    "selected_apis": [
+      "milp_tsp",
+      "astar"
+    ],
+    "expected_apis": "milp_tsp (optimal room visit order) + astar",
+    "path_length": 252.02871320220234,
+    "execution_time": 79.39485764503479,
+    "error_log": [
+      "Round 1: RuntimeError: Failed to solve TSP: object of type 'Nov3PlanningEnv' has no len()\nTraceback (most recent call last):\n  File \"<string>\", line 25, in find_path\n  File \"/home/bchoe7/B1K/dan_all_claude_generated_scripts/navigation_tasks/bddl_integration/nov3/planning_apis/milp_tsp.py\", line 227, in solve_sequence\n    if len(waypoints) <= 1:\nTypeError: object of type 'Nov3PlanningEnv' has no len()\n\nDuring handling of the above exception, another exception occurred:\n\nTraceback (most recent call last):\n  File \"/home/bchoe7/B1K/dan_all_claude_generated_scripts/navigation_tasks/bddl_integration/nov3/llm_code_synthesizer.py\", line 393, in _execute_generated_code\n    path = func(self.env, waypoint_positions)\n  File \"<string>\", line 27, in find_path\nRuntimeError: Failed to solve TSP: object of type 'Nov3PlanningEnv' has no len()\n",
+      "Round 2: RuntimeError: Failed to solve TSP: object of type 'Nov3PlanningEnv' has no len()\nTraceback (most recent call last):\n  File \"<string>\", line 29, in find_path\n  File \"/home/bchoe7/B1K/dan_all_claude_generated_scripts/navigation_tasks/bddl_integration/nov3/planning_apis/milp_tsp.py\", line 227, in solve_sequence\n    if len(waypoints) <= 1:\nTypeError: object of type 'Nov3PlanningEnv' has no len()\n\nDuring handling of the above exception, another exception occurred:\n\nTraceback (most recent call last):\n  File \"/home/bchoe7/B1K/dan_all_claude_generated_scripts/navigation_tasks/bddl_integration/nov3/llm_code_synthesizer.py\", line 393, in _execute_generated_code\n    path = func(self.env, waypoint_positions)\n  File \"<string>\", line 31, in find_path\nRuntimeError: Failed to solve TSP: object of type 'Nov3PlanningEnv' has no len()\n"
+    ]
+  },
+  {
+    "task_id": 10,
+    "task_description": "Patrol the house by repeatedly visiting 5 checkpoints: front door, back door, garage door, bedroom window, and living room window. Complete 3 patrol loops using the same efficient route.",
+    "waypoints": [
+      "garage",
+      "bedroom",
+      "bed",
+      "living_room"
+    ],
+    "success": false,
+    "num_rounds": 5,
+    "selected_apis": [
+      "prm"
+    ],
+    "expected_apis": "prm (build roadmap once, query multiple times)",
+    "path_length": null,
+    "execution_time": 57.36379933357239,
+    "error_log": [
+      "Round 1: TypeError: object of type 'PRMRoadmap' has no len()\nTraceback (most recent call last):\n  File \"/home/bchoe7/B1K/dan_all_claude_generated_scripts/navigation_tasks/bddl_integration/nov3/llm_code_synthesizer.py\", line 393, in _execute_generated_code\n    path = func(self.env, waypoint_positions)\n  File \"<string>\", line 37, in find_path\n  File \"/home/bchoe7/B1K/dan_all_claude_generated_scripts/navigation_tasks/bddl_integration/nov3/planning_apis/prm.py\", line 364, in solve_sequence\n    if waypoints is None or len(waypoints) == 0:\nTypeError: object of type 'PRMRoadmap' has no len()\n",
+      "Round 2: ValueError: all the input array dimensions except for the concatenation axis must match exactly, but along dimension 1, the array at index 0 has size 2 and the array at index 1 has size 1\nTraceback (most recent call last):\n  File \"/home/bchoe7/B1K/dan_all_claude_generated_scripts/navigation_tasks/bddl_integration/nov3/llm_code_synthesizer.py\", line 393, in _execute_generated_code\n    path = func(self.env, waypoint_positions)\n  File \"<string>\", line 43, in find_path\n  File \"/home/bchoe7/anaconda3/envs/behavior/lib/python3.10/site-packages/numpy/core/shape_base.py\", line 289, in vstack\n    return _nx.concatenate(arrs, 0, dtype=dtype, casting=casting)\nValueError: all the input array dimensions except for the concatenation axis must match exactly, but along dimension 1, the array at index 0 has size 2 and the array at index 1 has size 1\n",
+      "Round 3: ValueError: all the input array dimensions except for the concatenation axis must match exactly, but along dimension 1, the array at index 0 has size 2 and the array at index 1 has size 1\nTraceback (most recent call last):\n  File \"/home/bchoe7/B1K/dan_all_claude_generated_scripts/navigation_tasks/bddl_integration/nov3/llm_code_synthesizer.py\", line 393, in _execute_generated_code\n    path = func(self.env, waypoint_positions)\n  File \"<string>\", line 49, in find_path\n  File \"/home/bchoe7/anaconda3/envs/behavior/lib/python3.10/site-packages/numpy/core/shape_base.py\", line 289, in vstack\n    return _nx.concatenate(arrs, 0, dtype=dtype, casting=casting)\nValueError: all the input array dimensions except for the concatenation axis must match exactly, but along dimension 1, the array at index 0 has size 2 and the array at index 1 has size 1\n",
+      "Round 4: Path too short: 0 waypoints",
+      "Round 5: RuntimeError: Path too short: 0 waypoints\nTraceback (most recent call last):\n  File \"/home/bchoe7/B1K/dan_all_claude_generated_scripts/navigation_tasks/bddl_integration/nov3/llm_code_synthesizer.py\", line 393, in _execute_generated_code\n    path = func(self.env, waypoint_positions)\n  File \"<string>\", line 51, in find_path\nRuntimeError: Path too short: 0 waypoints\n"
+    ]
+  }
+]

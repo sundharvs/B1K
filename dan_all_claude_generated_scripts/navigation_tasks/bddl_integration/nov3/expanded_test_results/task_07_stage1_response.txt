@@ -1,0 +1,10 @@
+```analysis
+Task type: flexible_order_collection
+Waypoint order: flexible
+Navigation scale: global
+Reasoning: The task involves visiting multiple rooms (bedroom, kitchen, living room) to collect pieces of paper and then deliver them to a recycling bin. The order of visiting these rooms is flexible, as the goal is to optimize the visit order for efficiency. This makes it suitable for a Traveling Salesman Problem (TSP) approach to determine the optimal sequence of room visits. Once the optimal order is determined, A* can be used for global navigation between the rooms, ensuring collision-free paths.
+```
+
+```answer
+ANSWER=['milp_tsp', 'astar']
+```

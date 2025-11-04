@@ -1,0 +1,20 @@
+{
+  "task_name": "Clean Your House After A Wild Party",
+  "steps": [
+    "Go to the kitchen.",
+    "Approach the floor2.",
+    "Open the floor2.",
+    "Grasp 3 plates from the floor2.",
+    "Approach the dishwasher1.",
+    "Open the dishwasher1.",
+    "Place the 3 plates inside the dishwasher1.",
+    "Go to the living_room.",
+    "Approach the sink1.",
+    "Open the sink1.",
+    "Grasp 3 cups from the sink1.",
+    "Approach the dishwasher1.",
+    "Open the dishwasher1.",
+    "Place the 3 cups inside the dishwasher1."
+  ],
+  "description": "Go to the kitchen. Approach the floor2. Open the floor2. Grasp 3 plates from the floor2. Approach the dishwasher1. Open the dishwasher1. Place the 3 plates inside the dishwasher1. Go to the living_room. Approach the sink1. Open the sink1. Grasp 3 cups from the sink1. Approach the dishwasher1. Open the dishwasher1. Place the 3 cups inside the dishwasher1."
+}

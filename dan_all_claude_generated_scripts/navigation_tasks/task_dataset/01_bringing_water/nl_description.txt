@@ -1,0 +1,16 @@
+Task: Bringing Water
+================================================================================
+
+Step-by-Step Instructions:
+--------------------------------------------------------------------------------
+1. Go to the kitchen.
+2. Approach the electric_refrigerator1.
+3. Open the electric_refrigerator1.
+4. Grasp 2 bottles from the electric_refrigerator1.
+5. Approach the coffee_table1.
+6. Place the 2 bottles on top of the coffee_table1.
+
+--------------------------------------------------------------------------------
+Full Description:
+--------------------------------------------------------------------------------
+Go to the kitchen. Approach the electric_refrigerator1. Open the electric_refrigerator1. Grasp 2 bottles from the electric_refrigerator1. Approach the coffee_table1. Place the 2 bottles on top of the coffee_table1.

@@ -1,0 +1,209 @@
+
+======================================================================
+ROBUST FRAMEWORK TEST - 10 TASKS
+======================================================================
+
+Scene: /home/bchoe7/B1K/datasets/behavior-1k-assets/scenes/Beechwood_1_int
+Tasks: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+Output: /home/bchoe7/B1K/dan_all_claude_generated_scripts/navigation_tasks/bddl_integration/execution_traces_robust
+
+
+======================================================================
+TASK 01: 01_bringing_water
+======================================================================
+
+Stage 1: Parsing BDDL task...
+  ✓ Task: Bringing Water
+  ✓ Waypoints: ['kitchen', 'electric_refrigerator', 'coffee_table']
+  ✓ Parse time: 0.000s
+
+Stage 2: Waypoint Resolution & Validation...
+
+======================================================================
+✗ TASK 01 FAILED (Validation)
+======================================================================
+Error: Connectivity check failed: Waypoints 0 and 1 are in DISCONNECTED navigable regions. No path exists between (-3.8807475566864014, -2.0681956807772317) and (-1.9425894021987915, -2.232342481613159). Thi
+Time: 0.113s
+  📄 Trace saved: /home/bchoe7/B1K/dan_all_claude_generated_scripts/navigation_tasks/bddl_integration/execution_traces_robust/task_01_01_bringing_water/EXECUTION_TRACE.md
+
+======================================================================
+TASK 02: 02_bringing_in_mail
+======================================================================
+
+Stage 1: Parsing BDDL task...
+  ✓ Task: Bringing In Mail
+  ✓ Waypoints: ['mailbox', 'coffee_table']
+  ✓ Parse time: 0.000s
+
+Stage 2: Waypoint Resolution & Validation...
+
+======================================================================
+✗ TASK 02 FAILED (Validation)
+======================================================================
+Error: Connectivity check failed: Waypoints 0 and 1 are in DISCONNECTED navigable regions. No path exists between (1.0641287139483855, 7.314011314461567) and (-0.16741969770468834, 7.294382416040308). This t
+Time: 0.101s
+  📄 Trace saved: /home/bchoe7/B1K/dan_all_claude_generated_scripts/navigation_tasks/bddl_integration/execution_traces_robust/task_02_02_bringing_in_mail/EXECUTION_TRACE.md
+
+======================================================================
+TASK 03: 03_carrying_in_groceries
+======================================================================
+
+Stage 1: Parsing BDDL task...
+  ✓ Task: Carrying In Groceries
+  ✓ Waypoints: ['sack', 'the', 'electric_refrigerator', 'sack', 'the', 'electric_refrigerator']
+  ✓ Parse time: 0.000s
+
+Stage 2: Waypoint Resolution & Validation...
+
+======================================================================
+✗ TASK 03 FAILED (Validation)
+======================================================================
+Error: Connectivity check failed: Waypoints 1 and 2 are in DISCONNECTED navigable regions. No path exists between (1.0641287139483855, 7.314011314461567) and (-1.9425894021987915, -2.232342481613159). This t
+Time: 0.089s
+  📄 Trace saved: /home/bchoe7/B1K/dan_all_claude_generated_scripts/navigation_tasks/bddl_integration/execution_traces_robust/task_03_03_carrying_in_groceries/EXECUTION_TRACE.md
+
+======================================================================
+TASK 04: 04_bringing_laundry
+======================================================================
+
+Stage 1: Parsing BDDL task...
+  ✓ Task: Bringing Laundry
+  ✓ Waypoints: ['hamper', 'washer']
+  ✓ Parse time: 0.000s
+
+Stage 2: Waypoint Resolution & Validation...
+
+======================================================================
+✗ TASK 04 FAILED (Validation)
+======================================================================
+Error: Connectivity check failed: Waypoints 0 and 1 are in DISCONNECTED navigable regions. No path exists between (3.8572728633880615, -4.44054651260376) and (1.0641287139483855, 7.314011314461567). This tas
+Time: 0.087s
+  📄 Trace saved: /home/bchoe7/B1K/dan_all_claude_generated_scripts/navigation_tasks/bddl_integration/execution_traces_robust/task_04_04_bringing_laundry/EXECUTION_TRACE.md
+
+======================================================================
+TASK 05: 05_bringing_newspaper_in
+======================================================================
+
+Stage 1: Parsing BDDL task...
+  ✓ Task: Bringing Newspaper In
+  ✓ Waypoints: ['garden', 'driveway', 'coffee_table']
+  ✓ Parse time: 0.000s
+
+Stage 2: Waypoint Resolution & Validation...
+
+======================================================================
+✗ TASK 05 FAILED (Validation)
+======================================================================
+Error: Connectivity check failed: Waypoints 0 and 1 are in DISCONNECTED navigable regions. No path exists between (-5.725498676300049, -1.6956225633621216) and (1.0641287139483855, 7.314011314461567). This t
+Time: 0.088s
+  📄 Trace saved: /home/bchoe7/B1K/dan_all_claude_generated_scripts/navigation_tasks/bddl_integration/execution_traces_robust/task_05_05_bringing_newspaper_in/EXECUTION_TRACE.md
+
+======================================================================
+TASK 06: 06_carrying_out_garden_furniture
+======================================================================
+
+Stage 1: Parsing BDDL task...
+  ✓ Task: Carrying Out Garden Furniture
+  ✓ Waypoints: ['living_room', 'floor', 'lawn', 'living_room', 'floor', 'lawn']
+  ✓ Parse time: 0.000s
+
+Stage 2: Waypoint Resolution & Validation...
+
+======================================================================
+✗ TASK 06 FAILED (Validation)
+======================================================================
+Error: Connectivity check failed: Waypoints 0 and 1 are in DISCONNECTED navigable regions. No path exists between (1.5556980133056642, 5.607618618011474) and (-4.265660285949707, -3.6106364727020264). This t
+Time: 0.091s
+  📄 Trace saved: /home/bchoe7/B1K/dan_all_claude_generated_scripts/navigation_tasks/bddl_integration/execution_traces_robust/task_06_06_carrying_out_garden_furniture/EXECUTION_TRACE.md
+
+======================================================================
+TASK 07: 07_bringing_in_wood
+======================================================================
+
+Stage 1: Parsing BDDL task...
+  ✓ Task: Bringing In Wood
+  ✓ Waypoints: ['garden', 'floor', 'floor']
+  ✓ Parse time: 0.000s
+
+Stage 2: Waypoint Resolution & Validation...
+
+======================================================================
+✗ TASK 07 FAILED (Validation)
+======================================================================
+Error: Connectivity check failed: Waypoints 0 and 1 are in DISCONNECTED navigable regions. No path exists between (-5.725498676300049, -1.6956225633621216) and (-4.265660285949707, -3.6106364727020264). This
+Time: 0.089s
+  📄 Trace saved: /home/bchoe7/B1K/dan_all_claude_generated_scripts/navigation_tasks/bddl_integration/execution_traces_robust/task_07_07_bringing_in_wood/EXECUTION_TRACE.md
+
+======================================================================
+TASK 08: 08_bringing_glass_to_recycling
+======================================================================
+
+Stage 1: Parsing BDDL task...
+  ✓ Task: Bringing Glass To Recycling
+  ✓ Waypoints: ['kitchen', 'floor', 'recycling_bin']
+  ✓ Parse time: 0.000s
+
+Stage 2: Waypoint Resolution & Validation...
+
+======================================================================
+✗ TASK 08 FAILED (Validation)
+======================================================================
+Error: Connectivity check failed: Waypoints 0 and 1 are in DISCONNECTED navigable regions. No path exists between (-3.8807475566864014, -2.0681956807772317) and (-4.265660285949707, -3.6106364727020264). Thi
+Time: 0.087s
+  📄 Trace saved: /home/bchoe7/B1K/dan_all_claude_generated_scripts/navigation_tasks/bddl_integration/execution_traces_robust/task_08_08_bringing_glass_to_recycling/EXECUTION_TRACE.md
+
+======================================================================
+TASK 09: 09_bringing_paper_to_recycling
+======================================================================
+
+Stage 1: Parsing BDDL task...
+  ✓ Task: Bringing Paper To Recycling
+  ✓ Waypoints: ['corridor', 'floor', 'recycling_bin']
+  ✓ Parse time: 0.000s
+
+Stage 2: Waypoint Resolution & Validation...
+
+======================================================================
+✗ TASK 09 FAILED (Validation)
+======================================================================
+Error: Connectivity check failed: Waypoints 0 and 1 are in DISCONNECTED navigable regions. No path exists between (0.36701549163886477, 1.086981815951211) and (-4.265660285949707, -3.6106364727020264). This 
+Time: 0.088s
+  📄 Trace saved: /home/bchoe7/B1K/dan_all_claude_generated_scripts/navigation_tasks/bddl_integration/execution_traces_robust/task_09_09_bringing_paper_to_recycling/EXECUTION_TRACE.md
+
+======================================================================
+TASK 10: 10_bringing_in_kindling
+======================================================================
+
+Stage 1: Parsing BDDL task...
+  ✓ Task: Bringing In Kindling
+  ✓ Waypoints: ['garden', 'driveway', 'floor', 'garden', 'driveway', 'wood_fireplace']
+  ✓ Parse time: 0.000s
+
+Stage 2: Waypoint Resolution & Validation...
+
+======================================================================
+✗ TASK 10 FAILED (Validation)
+======================================================================
+Error: Connectivity check failed: Waypoints 0 and 1 are in DISCONNECTED navigable regions. No path exists between (-5.725498676300049, -1.6956225633621216) and (1.0641287139483855, 7.314011314461567). This t
+Time: 0.089s
+  📄 Trace saved: /home/bchoe7/B1K/dan_all_claude_generated_scripts/navigation_tasks/bddl_integration/execution_traces_robust/task_10_10_bringing_in_kindling/EXECUTION_TRACE.md
+
+======================================================================
+GENERATING MASTER SUMMARY
+======================================================================
+
+
+📊 Master summary saved: /home/bchoe7/B1K/dan_all_claude_generated_scripts/navigation_tasks/bddl_integration/execution_traces_robust/MASTER_SUMMARY.md
+
+======================================================================
+FINAL STATISTICS
+======================================================================
+
+Total tasks: 10
+✅ Successful: 0 (0%)
+⚠ Validation errors: 10 (100%)
+✗ Unexpected errors: 0 (0%)
+
+Output directory: /home/bchoe7/B1K/dan_all_claude_generated_scripts/navigation_tasks/bddl_integration/execution_traces_robust
+======================================================================
+

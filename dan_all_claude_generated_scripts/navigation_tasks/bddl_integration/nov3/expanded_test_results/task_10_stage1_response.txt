@@ -1,0 +1,10 @@
+```analysis
+Task type: multi_query_navigation
+Waypoint order: flexible
+Navigation scale: global
+Reasoning: The task involves patrolling the house by visiting multiple checkpoints repeatedly, which suggests a flexible order for visiting the checkpoints. The task requires navigating between different rooms and areas of the house, indicating a global navigation scale. Since the task involves repeated navigation queries in the same environment, using a PRM (Probabilistic Roadmap) is suitable as it allows for building a reusable roadmap that can be used for multiple queries efficiently.
+```
+
+```answer
+ANSWER=['prm']
+```

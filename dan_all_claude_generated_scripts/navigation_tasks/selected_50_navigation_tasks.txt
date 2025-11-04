@@ -1,0 +1,57 @@
+# Selected 50 Navigation-Heavy BDDL Tasks
+
+## Original 10 Tasks
+
+1. bringing_water
+2. bringing_in_mail
+3. carrying_in_groceries
+4. bringing_laundry
+5. bringing_newspaper_in
+6. carrying_out_garden_furniture
+7. bringing_in_wood
+8. bringing_glass_to_recycling
+9. bringing_paper_to_recycling
+10. bringing_in_kindling
+
+## Additional 40 Tasks
+
+11. turning_out_all_lights_before_sleep
+12. unpacking_moving_van
+13. clean_the_exterior_of_your_garage
+14. clean_your_house_after_a_wild_party
+15. cleaning_barbecue_grill
+16. cleaning_camper_or_RV
+17. cleaning_the_hot_tub
+18. cleaning_the_pool
+19. collecting_dishes_from_around_house
+20. prepare_sea_salt_soak
+21. wash_a_leotard
+22. carrying_water
+23. bottling_wine
+24. boxing_food_after_dinner
+25. changing_dogs_water
+26. changing_light_bulbs
+27. chlorinating_the_pool
+28. clean_a_computer_monitor
+29. clean_a_flat_panel_monitor
+30. clean_a_gravestone
+31. clean_a_kitchen_table
+32. clean_a_longboard
+33. clean_a_mattress
+34. clean_a_sauna
+35. clean_cement
+36. clean_piano_keys
+37. clean_place_mats
+38. clean_skateboard_bearings
+39. clean_up_after_a_dinner_party
+40. clean_wine_glasses
+41. clean_your_goal_keeper_gloves
+42. clean_your_kitty_litter_box
+43. cleaning_carpets
+44. cleaning_garage
+45. cleaning_high_chair
+46. cleaning_shoes
+47. cleaning_sneakers
+48. cleaning_vehicles
+49. cleaning_windows
+50. putting_away_toys

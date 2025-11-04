@@ -1,0 +1,22 @@
+Task: Bringing In Kindling
+================================================================================
+
+Step-by-Step Instructions:
+--------------------------------------------------------------------------------
+1. Go to the garden.
+2. Approach the driveway1.
+3. Open the driveway1.
+4. Grasp 3 firewoods from the driveway1.
+5. Approach the floor2.
+6. Place the 3 firewoods on top of the floor2.
+7. Go to the garden.
+8. Approach the driveway1.
+9. Open the driveway1.
+10. Grasp 3 firewoods from the driveway1.
+11. Approach the wood_fireplace1.
+12. Place the 3 firewoods next to the wood_fireplace1.
+
+--------------------------------------------------------------------------------
+Full Description:
+--------------------------------------------------------------------------------
+Go to the garden. Approach the driveway1. Open the driveway1. Grasp 3 firewoods from the driveway1. Approach the floor2. Place the 3 firewoods on top of the floor2. Go to the garden. Approach the driveway1. Open the driveway1. Grasp 3 firewoods from the driveway1. Approach the wood_fireplace1. Place the 3 firewoods next to the wood_fireplace1.

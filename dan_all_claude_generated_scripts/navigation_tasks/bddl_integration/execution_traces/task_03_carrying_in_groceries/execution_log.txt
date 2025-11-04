@@ -1,0 +1,114 @@
+
+======================================================================
+Processing: 03_carrying_in_groceries
+======================================================================
+
+[1/4] Parsing BDDL NL task...
+  ✓ Parsed: Carrying In Groceries
+  ✓ Waypoints: 6
+
+[2/4] Simplifying to navigation-only task...
+  ✓ Analysis method: KEYWORD
+  ✓ Navigation description: Navigate from sack to electric_refrigerator, passing through the, electric_refrigerator, sack, and the. Specific approach positions required for some waypoints.
+  ✓ Constraints: 7
+    - Temporal: False
+    - Spatial: True
+    - Ordering: False
+  ✓ Complexity score: 0.88
+
+[3/4] Selecting planner...
+  → Forced planner: hybrid
+  (Recommended: milp)
+
+[4/4] Executing planning with HYBRID...
+
+=== HYBRID PLANNER ===
+Stage 1: MILP for task planning (waypoint ordering)
+Stage 2: RRT for motion planning (collision-free paths)
+
+Input waypoints to visit: []
+
+[Stage 1] Running MILP with simplified obstacles...
+  Start: [-1.9425894  -2.23234248]
+  Goal: [-1.9425894  -2.23234248]
+  Required intermediate waypoints: 0
+Set parameter WLSAccessID
+Set parameter WLSSecret
+Set parameter LicenseID to value 2676308
+Academic license 2676308 - for non-commercial use only - registered to bc___@gatech.edu
+Set parameter TimeLimit to value 30
+Gurobi Optimizer version 12.0.0 build v12.0.0rc1 (linux64 - "Ubuntu 22.04.5 LTS")
+
+CPU model: Intel(R) Core(TM) i9-14900K, instruction set [SSE2|AVX|AVX2]
+Thread count: 32 physical cores, 32 logical processors, using up to 32 threads
+
+Non-default parameters:
+TimeLimit  30
+
+Academic license 2676308 - for non-commercial use only - registered to bc___@gatech.edu
+Optimize a model with 1470 rows, 1169 columns and 3824 nonzeros
+Model fingerprint: 0xdf4d1130
+Model has 29 quadratic constraints
+Variable types: 89 continuous, 1080 integer (1080 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 1e+02]
+  QMatrix range    [1e+00, 2e+00]
+  Objective range  [1e+00, 1e+00]
+  Bounds range     [1e+00, 9e+00]
+  RHS range        [1e+00, 1e+02]
+  QRHS range       [1e+00, 1e+00]
+Presolve removed 178 rows and 150 columns
+Presolve time: 0.00s
+Presolved: 1292 rows, 1019 columns, 4196 nonzeros
+Presolved model has 29 quadratic constraint(s)
+Variable types: 85 continuous, 934 integer (934 binary)
+
+Root relaxation: objective 0.000000e+00, 602 iterations, 0.00 seconds (0.00 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+H    0     0                       0.0000000    0.00000  0.00%     -    0s
+     0     0    0.00000    0  197    0.00000    0.00000  0.00%     -    0s
+
+Explored 1 nodes (603 simplex iterations) in 0.01 seconds (0.02 work units)
+Thread count was 32 (of 32 available processors)
+
+Solution count 1: 0 
+
+Optimal solution found (tolerance 1.00e-04)
+Best objective 0.000000000000e+00, best bound 0.000000000000e+00, gap 0.0000%
+Gurobi solved optimally in 0.01s
+Objective value: 0.00
+MILP found feasible solution, using required waypoints in order
+
+[Stage 1 Complete] Waypoint sequence determined:
+  1. (-1.94, -2.23)
+  2. (-1.94, -2.23)
+
+[Stage 2] Computing collision-free paths with RRT...
+
+  Segment 1/1: (-1.94, -2.23) → (-1.94, -2.23)
+    ✓ Path found: 3 points, 0.10m
+
+[Stage 2 Complete] Full path: 3 points, 0.10m
+
+=== HYBRID PLANNER SUCCESS ===
+  ✓ SUCCESS!
+    Path length: 0.10m
+    Waypoints: 3
+    Time: 0.252s
+
+======================================================================
+Total pipeline time: 0.28s
+======================================================================
+
+======================================================================
+RESULT SUMMARY
+======================================================================
+Task: Carrying In Groceries
+Planner: hybrid
+Success: ✓ YES
+Path length: 0.10m
+Execution time: 0.252s
+======================================================================

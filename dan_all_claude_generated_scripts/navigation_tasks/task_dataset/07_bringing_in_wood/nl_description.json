@@ -1,0 +1,12 @@
+{
+  "task_name": "Bringing In Wood",
+  "steps": [
+    "Go to the garden.",
+    "Approach the floor1.",
+    "Open the floor1.",
+    "Grasp 3 plywoods from the floor1.",
+    "Approach the floor2.",
+    "Place the 3 plywoods on top of the floor2."
+  ],
+  "description": "Go to the garden. Approach the floor1. Open the floor1. Grasp 3 plywoods from the floor1. Approach the floor2. Place the 3 plywoods on top of the floor2."
+}

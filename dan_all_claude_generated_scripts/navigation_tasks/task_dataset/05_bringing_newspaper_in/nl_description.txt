@@ -1,0 +1,16 @@
+Task: Bringing Newspaper In
+================================================================================
+
+Step-by-Step Instructions:
+--------------------------------------------------------------------------------
+1. Go to the garden.
+2. Approach the driveway1.
+3. Open the driveway1.
+4. Grasp the newspaper from the driveway1.
+5. Approach the coffee_table1.
+6. Place the newspaper on top of the coffee_table1.
+
+--------------------------------------------------------------------------------
+Full Description:
+--------------------------------------------------------------------------------
+Go to the garden. Approach the driveway1. Open the driveway1. Grasp the newspaper from the driveway1. Approach the coffee_table1. Place the newspaper on top of the coffee_table1.

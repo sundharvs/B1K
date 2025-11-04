@@ -1,0 +1,90 @@
+# Curated Navigation-Heavy BDDL Tasks
+
+This file contains 10 BDDL tasks that are navigation-heavy, requiring the robot
+to physically navigate between different locations/rooms.
+
+## Task List
+
+1. bringing_water
+   - Source: Kitchen (inside refrigerator)
+   - Destination: Living room (on top of coffee table)
+   - Objects: 2 bottles
+   - Navigation: Kitchen → Living room
+
+2. bringing_in_mail
+   - Source: Garden (inside mailbox)
+   - Destination: Living room (on top of coffee table)
+   - Objects: Mail
+   - Navigation: Garden → Living room
+
+3. carrying_in_groceries
+   - Source: Garage (inside car, inside sack)
+   - Destination: Kitchen (inside refrigerator)
+   - Objects: Tomato, milk carton
+   - Navigation: Garage → Kitchen
+
+4. bringing_laundry
+   - Source: Living room (inside hamper)
+   - Destination: Utility room (inside washer)
+   - Objects: 2 garments (with stains)
+   - Navigation: Living room → Utility room
+
+5. bringing_newspaper_in
+   - Source: Garden (on top of driveway)
+   - Destination: Living room (on top of coffee table)
+   - Objects: Newspaper
+   - Navigation: Garden → Living room
+
+6. carrying_out_garden_furniture
+   - Source: Living room (on top of floor)
+   - Destination: Garden (on top of lawn)
+   - Objects: 2 lawn chairs, barrow
+   - Navigation: Living room → Garden
+
+7. bringing_in_wood
+   - Source: Garden (on top of floor)
+   - Destination: Corridor (on top of floor)
+   - Objects: 3 plywood pieces
+   - Navigation: Garden → Corridor
+
+8. bringing_glass_to_recycling
+   - Source: Kitchen (on top of floor)
+   - Destination: Garden (inside recycling bin)
+   - Objects: Water glass
+   - Navigation: Kitchen → Garden
+
+9. bringing_paper_to_recycling
+   - Source: Corridor (on top of floor)
+   - Destination: Corridor (inside recycling bin)
+   - Objects: 3 papers
+   - Navigation: Within corridor (minimal navigation)
+
+10. bringing_in_kindling
+    - Source: Garden (on top of driveway)
+    - Destination: Living room (on top of floor, next to fireplace)
+    - Objects: 3 firewood pieces
+    - Navigation: Garden → Living room
+
+## Common Patterns
+
+### Room Transitions
+- Garden ↔ Living room: 5 tasks (mail, newspaper, kindling, furniture, glass recycling)
+- Kitchen ↔ Living room: 1 task (water bottles)
+- Garage → Kitchen: 1 task (groceries)
+- Living room → Utility room: 1 task (laundry)
+- Garden → Corridor: 1 task (wood)
+- Within same room: 1 task (paper recycling)
+
+### Container Operations
+- Opening/closing containers: 7 tasks involve containers (fridge, mailbox, car, hamper, washer, recycling bin)
+- Tasks with explicit close requirement: 6 tasks (water, mail, groceries, glass recycling, paper recycling)
+
+### Object Quantities
+- Single object: 3 tasks (mail, newspaper, glass)
+- Multiple objects (2-4): 7 tasks
+
+### Manipulation Actions
+- Grasp/place: All tasks
+- Open/close: 7 tasks
+- Navigate between rooms: 9 tasks
+- Spatial relationships: ontop (7), inside (6), nextto (1)

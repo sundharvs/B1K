@@ -1,0 +1,46 @@
+B1K-AUDR Multiple Seed Test Summary
+======================================================================
+
+Scene: /home/bchoe7/B1K/datasets/behavior-1k-assets/scenes/Beechwood_1_int
+Timestamp: 20251103_215336
+Seeds tested: 2000 to 2004
+Total tests: 5
+
+Statistics:
+  Both planners succeeded: 5/5 (100.0%)
+  A* succeeded: 5/5 (100.0%)
+  RRT succeeded: 5/5 (100.0%)
+  Connected environments: 5/5 (100.0%)
+
+Detailed Results:
+----------------------------------------------------------------------
+
+Seed 2002:
+  Environment found: True
+  A* success: True (4.23m, 3 waypoints)
+  RRT success: True (6.47m, 9 waypoints)
+  Output: final_test_outputs/seed_02000.png
+
+Seed 2002:
+  Environment found: True
+  A* success: True (4.23m, 3 waypoints)
+  RRT success: True (6.47m, 9 waypoints)
+  Output: final_test_outputs/seed_02001.png
+
+Seed 2002:
+  Environment found: True
+  A* success: True (4.23m, 3 waypoints)
+  RRT success: True (6.47m, 9 waypoints)
+  Output: final_test_outputs/seed_02002.png
+
+Seed 2004:
+  Environment found: True
+  A* success: True (7.07m, 3 waypoints)
+  RRT success: True (7.57m, 10 waypoints)
+  Output: final_test_outputs/seed_02003.png
+
+Seed 2004:
+  Environment found: True
+  A* success: True (7.07m, 3 waypoints)
+  RRT success: True (7.57m, 10 waypoints)
+  Output: final_test_outputs/seed_02004.png

@@ -1,0 +1,69 @@
+{
+  "summary": {
+    "total_tasks": 5,
+    "successful": 0,
+    "failed": 5,
+    "success_rate": "0.0%",
+    "total_time": "15.05s",
+    "avg_time_per_task": "3.01s",
+    "avg_path_length": "0.00m",
+    "timestamp": "2025-10-31T13:27:55.184865"
+  },
+  "results": [
+    {
+      "task_id": "01_bringing_water",
+      "task_name": "bringing_water",
+      "planner_used": "hybrid",
+      "success": false,
+      "planning_time": 14.979113578796387,
+      "path_length": 0.0,
+      "num_waypoints": 0,
+      "error_message": "Exception: 'FrameworkResult' object has no attribute 'success'",
+      "timestamp": "2025-10-31T13:27:55.109030"
+    },
+    {
+      "task_id": "02_bringing_in_mail",
+      "task_name": "bringing_in_mail",
+      "planner_used": "hybrid",
+      "success": false,
+      "planning_time": 0.01813960075378418,
+      "path_length": 0.0,
+      "num_waypoints": 0,
+      "error_message": "Exception: 'FrameworkResult' object has no attribute 'success'",
+      "timestamp": "2025-10-31T13:27:55.127207"
+    },
+    {
+      "task_id": "03_carrying_in_groceries",
+      "task_name": "carrying_in_groceries",
+      "planner_used": "hybrid",
+      "success": false,
+      "planning_time": 0.03664588928222656,
+      "path_length": 0.0,
+      "num_waypoints": 0,
+      "error_message": "Exception: 'FrameworkResult' object has no attribute 'success'",
+      "timestamp": "2025-10-31T13:27:55.163872"
+    },
+    {
+      "task_id": "04_bringing_laundry",
+      "task_name": "bringing_laundry",
+      "planner_used": "hybrid",
+      "success": false,
+      "planning_time": 0.0102691650390625,
+      "path_length": 0.0,
+      "num_waypoints": 0,
+      "error_message": "Exception: 'FrameworkResult' object has no attribute 'success'",
+      "timestamp": "2025-10-31T13:27:55.174167"
+    },
+    {
+      "task_id": "05_bringing_newspaper_in",
+      "task_name": "bringing_newspaper_in",
+      "planner_used": "hybrid",
+      "success": false,
+      "planning_time": 0.010662555694580078,
+      "path_length": 0.0,
+      "num_waypoints": 0,
+      "error_message": "Exception: 'FrameworkResult' object has no attribute 'success'",
+      "timestamp": "2025-10-31T13:27:55.184849"
+    }
+  ]
+}

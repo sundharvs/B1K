@@ -1,0 +1,16 @@
+Task: Bringing In Wood
+================================================================================
+
+Step-by-Step Instructions:
+--------------------------------------------------------------------------------
+1. Go to the garden.
+2. Approach the floor1.
+3. Open the floor1.
+4. Grasp 3 plywoods from the floor1.
+5. Approach the floor2.
+6. Place the 3 plywoods on top of the floor2.
+
+--------------------------------------------------------------------------------
+Full Description:
+--------------------------------------------------------------------------------
+Go to the garden. Approach the floor1. Open the floor1. Grasp 3 plywoods from the floor1. Approach the floor2. Place the 3 plywoods on top of the floor2.

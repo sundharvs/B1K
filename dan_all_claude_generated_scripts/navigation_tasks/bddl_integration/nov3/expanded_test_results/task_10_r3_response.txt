@@ -1,0 +1,67 @@
+The error you're encountering indicates that the dimensions of the arrays being concatenated do not match. This can happen if the `path` returned by `solve_prm` is not in the expected format. Let's ensure that the path is always a 2D array with two columns before concatenation.
+
+Here's the corrected code:
+
+```python
+import numpy as np
+from planning_apis.prm import solve_sequence as solve_prm
+from planning_apis.prm import build_roadmap
+
+def find_path(env, waypoint_positions):
+    '''
+    Find path for navigation task.
+
+    Args:
+        env: Environment object with:
+            - binary_map: (H, W) numpy array
+            - is_navigable(pos): Check if position is navigable
+            - x_min, x_max, y_min, y_max: Map bounds
+            - map_resolution: meters per pixel
+        waypoint_positions: Dict mapping waypoint names to (x, y) tuples
+
+    Returns:
+        path: (N, 2) numpy array of waypoints from start to goal
+    '''
+    # Define the patrol sequence
+    patrol_sequence = ['garage', 'bedroom', 'living_room', 'bedroom', 'garage']
+    
+    # Ensure all waypoints are navigable
+    for waypoint in patrol_sequence:
+        if not env.is_navigable(waypoint_positions[waypoint]):
+            raise ValueError(f"Waypoint {waypoint} at {waypoint_positions[waypoint]} is not navigable.")
+    
+    # Build the roadmap for the environment
+    roadmap = build_roadmap(env)
+    
+    # Initialize the complete path
+    complete_path = np.empty((0, 2))
+    
+    # Perform 3 patrol loops
+    for _ in range(3):
+        # Extract the positions for the current patrol sequence
+        waypoints = [waypoint_positions[wp] for wp in patrol_sequence]
+        
+        # Solve the path for the current patrol sequence
+        path = solve_prm(env, waypoints, roadmap)
+        
+        # Ensure the path is a 2D array with two columns
+        if path is not None and path.size > 0:
+            path = np.atleast_2d(path)
+            if path.shape[1] != 2:
+                raise ValueError("Path returned by solve_prm does not have two columns.")
+        else:
+            # If path is empty, create an empty 2D array with two columns
+            path = np.empty((0, 2))
+        
+        # Concatenate the path to the complete path
+        complete_path = np.vstack((complete_path, path))
+    
+    return complete_path
+```
+
+### Key Adjustments:
+1. **Empty Path Handling**: If `solve_prm` returns an empty path, we explicitly create an empty 2D array with two columns to ensure compatibility with `np.vstack()`.
+2. **Path Validation**: We ensure that the path is always a 2D array with two columns before concatenation.
+3. **Error Handling**: If the path does not have two columns, a `ValueError` is raised to indicate an unexpected path format.
+
+These changes should help prevent the dimension mismatch error during concatenation.

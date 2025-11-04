@@ -1,0 +1,106 @@
+✓ LLM-enhanced constraint analysis enabled
+
+======================================================================
+Processing: 01_bringing_water
+======================================================================
+
+[1/4] Parsing BDDL NL task...
+  ✓ Parsed: Bringing Water
+  ✓ Waypoints: 3
+
+[2/4] Simplifying to navigation-only task...
+  ✓ Analysis method: LLM
+  ✓ Navigation description: Navigate from kitchen to coffee_table, passing through electric_refrigerator. Waypoints must be visited in order. Specific approach positions required for some waypoints.
+  ✓ Constraints: 5
+    - Temporal: True
+    - Spatial: True
+    - Ordering: True
+  ✓ Complexity score: 0.60
+
+[3/4] Selecting planner...
+  → Forced planner: hybrid
+  (Recommended: milp)
+
+[4/4] Executing planning with HYBRID...
+
+=== HYBRID PLANNER ===
+Stage 1: MILP for task planning (waypoint ordering)
+Stage 2: RRT for motion planning (collision-free paths)
+
+Input waypoints to visit: []
+
+[Stage 1] Running MILP with simplified obstacles...
+  Start: [-1.9425894  -2.23234248]
+  Goal: [-0.1674197   7.29438242]
+  Required intermediate waypoints: 0
+Set parameter WLSAccessID
+Set parameter WLSSecret
+Set parameter LicenseID to value 2676308
+Academic license 2676308 - for non-commercial use only - registered to bc___@gatech.edu
+Set parameter TimeLimit to value 30
+Gurobi Optimizer version 12.0.0 build v12.0.0rc1 (linux64 - "Ubuntu 22.04.5 LTS")
+
+CPU model: Intel(R) Core(TM) i9-14900K, instruction set [SSE2|AVX|AVX2]
+Thread count: 32 physical cores, 32 logical processors, using up to 32 threads
+
+Non-default parameters:
+TimeLimit  30
+
+Academic license 2676308 - for non-commercial use only - registered to bc___@gatech.edu
+Optimize a model with 1470 rows, 1169 columns and 3824 nonzeros
+Model fingerprint: 0x90a87ab9
+Model has 29 quadratic constraints
+Variable types: 89 continuous, 1080 integer (1080 binary)
+Coefficient statistics:
+  Matrix range     [1e+00, 1e+02]
+  QMatrix range    [1e+00, 2e+00]
+  Objective range  [1e+00, 1e+00]
+  Bounds range     [1e+00, 9e+00]
+  RHS range        [2e-01, 1e+02]
+  QRHS range       [1e+00, 1e+00]
+Presolve removed 171 rows and 144 columns
+Presolve time: 0.01s
+Presolved: 1299 rows, 1025 columns, 4218 nonzeros
+Presolved model has 29 quadratic constraint(s)
+Variable types: 85 continuous, 940 integer (940 binary)
+
+Root relaxation: objective 1.130189e+01, 919 iterations, 0.00 seconds (0.01 work units)
+
+    Nodes    |    Current Node    |     Objective Bounds      |     Work
+ Expl Unexpl |  Obj  Depth IntInf | Incumbent    BestBd   Gap | It/Node Time
+
+     0     0   11.30189    0    -          -   11.30189      -     -    0s
+     0     0   11.30189    0    1          -   11.30189      -     -    0s
+H    0     0                      11.3019025   11.30189  0.00%     -    0s
+
+Explored 1 nodes (1264 simplex iterations) in 0.02 seconds (0.03 work units)
+Thread count was 32 (of 32 available processors)
+
+Solution count 1: 11.3019 
+
+Optimal solution found (tolerance 1.00e-04)
+Best objective 1.130190251550e+01, best bound 1.130189460215e+01, gap 0.0001%
+Gurobi solved optimally in 0.02s
+Objective value: 11.30
+MILP found feasible solution, using required waypoints in order
+
+[Stage 1 Complete] Waypoint sequence determined:
+  1. (-1.94, -2.23)
+  2. (-0.17, 7.29)
+
+[Stage 2] Computing collision-free paths with RRT...
+
+  Segment 1/1: (-1.94, -2.23) → (-0.17, 7.29)
+  ✗ FAILED: Exception during planning: RRT failed to find path within 10000 iterations
+
+======================================================================
+Total pipeline time: 20.65s
+======================================================================
+
+======================================================================
+RESULT SUMMARY
+======================================================================
+Task: Bringing Water
+Planner: hybrid
+Success: ✗ NO
+======================================================================

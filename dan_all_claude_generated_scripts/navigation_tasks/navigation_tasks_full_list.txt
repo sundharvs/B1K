@@ -1,0 +1,559 @@
+# Navigation-Heavy BDDL Tasks (2+ rooms)
+# Total: 139
+
+  1. turning_out_all_lights_before_sleep
+     Rooms (7): childs_room, dining_room, bathroom, kitchen, corridor, bedroom, utility_room
+     Objects: 9
+
+  2. unpacking_moving_van
+     Rooms (4): bedroom, garage, garden, kitchen
+     Objects: 10
+
+  3. clean_the_exterior_of_your_garage
+     Rooms (3): garage, garden, bathroom
+     Objects: 9
+
+  4. clean_your_house_after_a_wild_party
+     Rooms (3): living_room, kitchen, bathroom
+     Objects: 34
+
+  5. cleaning_barbecue_grill
+     Rooms (3): kitchen, garage, garden
+     Objects: 10
+
+  6. cleaning_camper_or_RV
+     Rooms (3): garage, garden, bathroom
+     Objects: 14
+
+  7. cleaning_the_hot_tub
+     Rooms (3): garage, garden, bathroom
+     Objects: 6
+
+  8. cleaning_the_pool
+     Rooms (3): garage, garden, bathroom
+     Objects: 8
+
+  9. collecting_dishes_from_around_house
+     Rooms (3): bedroom, living_room, kitchen
+     Objects: 8
+
+ 10. prepare_sea_salt_soak
+     Rooms (3): bedroom, kitchen, bathroom
+     Objects: 12
+
+ 11. wash_a_leotard
+     Rooms (3): bedroom, closet, bathroom
+     Objects: 15
+
+ 12. bottling_wine
+     Rooms (2): kitchen, dining_room
+     Objects: 17
+
+ 13. boxing_food_after_dinner
+     Rooms (2): kitchen, dining_room
+     Objects: 11
+
+ 14. bringing_glass_to_recycling
+     Rooms (2): garden, kitchen
+     Objects: 5
+
+ 15. bringing_in_kindling
+     Rooms (2): living_room, garden
+     Objects: 8
+
+ 16. bringing_in_mail
+     Rooms (2): living_room, garden
+     Objects: 6
+
+ 17. bringing_in_wood
+     Rooms (2): corridor, garden
+     Objects: 6
+
+ 18. bringing_laundry
+     Rooms (2): living_room, utility_room
+     Objects: 8
+
+ 19. bringing_newspaper_in
+     Rooms (2): living_room, garden
+     Objects: 5
+
+ 20. bringing_water
+     Rooms (2): living_room, kitchen
+     Objects: 6
+
+ 21. carrying_in_groceries
+     Rooms (2): garage, kitchen
+     Objects: 8
+
+ 22. carrying_out_garden_furniture
+     Rooms (2): living_room, garden
+     Objects: 6
+
+ 23. carrying_water
+     Rooms (2): kitchen, bathroom
+     Objects: 8
+
+ 24. changing_dogs_water
+     Rooms (2): living_room, kitchen
+     Objects: 5
+
+ 25. changing_light_bulbs
+     Rooms (2): bedroom, dining_room
+     Objects: 10
+
+ 26. chlorinating_the_pool
+     Rooms (2): garden, bathroom
+     Objects: 7
+
+ 27. clean_a_computer_monitor
+     Rooms (2): computer_lab, bathroom
+     Objects: 8
+
+ 28. clean_a_flat_panel_monitor
+     Rooms (2): shared_office, bathroom
+     Objects: 11
+
+ 29. clean_a_gravestone
+     Rooms (2): garden, bathroom
+     Objects: 10
+
+ 30. clean_a_kitchen_table
+     Rooms (2): kitchen, dining_room
+     Objects: 13
+
+ 31. clean_a_longboard
+     Rooms (2): kitchen, garden
+     Objects: 11
+
+ 32. clean_a_mattress
+     Rooms (2): bedroom, bathroom
+     Objects: 11
+
+ 33. clean_a_sauna
+     Rooms (2): sauna, bathroom
+     Objects: 17
+
+ 34. clean_cement
+     Rooms (2): garage, garden
+     Objects: 9
+
+ 35. clean_piano_keys
+     Rooms (2): living_room, utility_room
+     Objects: 6
+
+ 36. clean_place_mats
+     Rooms (2): dining_room, utility_room
+     Objects: 14
+
+ 37. clean_skateboard_bearings
+     Rooms (2): bedroom, bathroom
+     Objects: 12
+
+ 38. clean_up_after_a_dinner_party
+     Rooms (2): kitchen, dining_room
+     Objects: 12
+
+ 39. clean_wine_glasses
+     Rooms (2): kitchen, bar
+     Objects: 14
+
+ 40. clean_your_goal_keeper_gloves
+     Rooms (2): kitchen, bathroom
+     Objects: 12
+
+ 41. clean_your_kitty_litter_box
+     Rooms (2): bedroom, bathroom
+     Objects: 11
+
+ 42. cleaning_carpets
+     Rooms (2): corridor, utility_room
+     Objects: 10
+
+ 43. cleaning_garage
+     Rooms (2): storage_room, garage
+     Objects: 15
+
+ 44. cleaning_high_chair
+     Rooms (2): kitchen, dining_room
+     Objects: 7
+
+ 45. cleaning_restaurant_table
+     Rooms (2): kitchen, dining_room
+     Objects: 15
+
+ 46. cleaning_shoes
+     Rooms (2): bedroom, bathroom
+     Objects: 13
+
+ 47. cleaning_skis
+     Rooms (2): bathroom, utility_room
+     Objects: 13
+
+ 48. cleaning_sneakers
+     Rooms (2): living_room, kitchen
+     Objects: 16
+
+ 49. cleaning_table_after_clearing
+     Rooms (2): kitchen, dining_room
+     Objects: 8
+
+ 50. cleaning_up_after_a_meal
+     Rooms (2): kitchen, dining_room
+     Objects: 22
+
+ 51. cleaning_vehicles
+     Rooms (2): garage, bathroom
+     Objects: 11
+
+ 52. cleaning_windows
+     Rooms (2): living_room, kitchen
+     Objects: 15
+
+ 53. clearing_table_after_breakfast
+     Rooms (2): kitchen, dining_room
+     Objects: 16
+
+ 54. clearing_table_after_dinner
+     Rooms (2): kitchen, dining_room
+     Objects: 11
+
+ 55. clearing_table_after_snacks
+     Rooms (2): kitchen, dining_room
+     Objects: 11
+
+ 56. clearing_table_after_supper
+     Rooms (2): kitchen, dining_room
+     Objects: 18
+
+ 57. collecting_dishes_from_restaurant_tables
+     Rooms (2): kitchen, dining_room
+     Objects: 10
+
+ 58. collecting_mail_from_the_letterbox
+     Rooms (2): living_room, garden
+     Objects: 6
+
+ 59. collecting_wood
+     Rooms (2): living_room, garden
+     Objects: 7
+
+ 60. decorating_outside_for_holidays
+     Rooms (2): living_room, garden
+     Objects: 12
+
+ 61. delivering_groceries_to_doorstep
+     Rooms (2): corridor, garden
+     Objects: 7
+
+ 62. disposing_of_trash_for_adult
+     Rooms (2): kitchen, bathroom
+     Objects: 12
+
+ 63. doing_housework_for_adult
+     Rooms (2): living_room, kitchen
+     Objects: 16
+
+ 64. donating_clothing
+     Rooms (2): bedroom, closet
+     Objects: 12
+
+ 65. emptying_ashtray
+     Rooms (2): kitchen, dining_room
+     Objects: 9
+
+ 66. getting_package_from_post_office
+     Rooms (2): shared_office, private_office
+     Objects: 14
+
+ 67. hanging_address_numbers
+     Rooms (2): living_room, garden
+     Objects: 9
+
+ 68. hanging_clothes
+     Rooms (2): bedroom, closet
+     Objects: 10
+
+ 69. installing_alarms
+     Rooms (2): living_room, dining_room
+     Objects: 6
+
+ 70. installing_smoke_detectors
+     Rooms (2): garage, kitchen
+     Objects: 6
+
+ 71. laying_clothes_out
+     Rooms (2): bedroom, closet
+     Objects: 8
+
+ 72. laying_out_a_feast
+     Rooms (2): kitchen, dining_room
+     Objects: 18
+
+ 73. laying_restaurant_table_for_dinner
+     Rooms (2): kitchen, dining_room
+     Objects: 37
+
+ 74. laying_tile_floors
+     Rooms (2): corridor, bathroom
+     Objects: 7
+
+ 75. laying_wood_floors
+     Rooms (2): living_room, kitchen
+     Objects: 9
+
+ 76. loading_the_car
+     Rooms (2): garage, living_room
+     Objects: 8
+
+ 77. mailing_letters
+     Rooms (2): living_room, garden
+     Objects: 8
+
+ 78. make_a_clothes_line
+     Rooms (2): garden, utility_room
+     Objects: 5
+
+ 79. mopping_floors
+     Rooms (2): corridor, bathroom
+     Objects: 10
+
+ 80. moving_boxes_to_storage
+     Rooms (2): garage, living_room
+     Objects: 5
+
+ 81. moving_stuff_to_storage
+     Rooms (2): storage_room, living_room
+     Objects: 12
+
+ 82. mowing_the_lawn
+     Rooms (2): garage, garden
+     Objects: 5
+
+ 83. opening_doors
+     Rooms (2): living_room, bathroom
+     Objects: 4
+
+ 84. organizing_items_for_yard_sale
+     Rooms (2): living_room, garden
+     Objects: 15
+
+ 85. pack_for_the_pool
+     Rooms (2): living_room, kitchen
+     Objects: 15
+
+ 86. picking_up_baggage
+     Rooms (2): bedroom, garage
+     Objects: 6
+
+ 87. picking_up_clothes
+     Rooms (2): childs_room, closet
+     Objects: 8
+
+ 88. picking_up_take_out_food
+     Rooms (2): living_room, dining_room
+     Objects: 6
+
+ 89. picking_up_trash
+     Rooms (2): living_room, kitchen
+     Objects: 7
+
+ 90. place_houseplants_around_your_home
+     Rooms (2): garden, dining_room
+     Objects: 10
+
+ 91. polish_wood_floors
+     Rooms (2): garage, living_room
+     Objects: 7
+
+ 92. prepare_a_boat_for_fishing
+     Rooms (2): garden, bathroom
+     Objects: 13
+
+ 93. prepare_a_breakfast_bar
+     Rooms (2): kitchen, dining_room
+     Objects: 22
+
+ 94. prepare_a_slow_dinner_party
+     Rooms (2): kitchen, dining_room
+     Objects: 19
+
+ 95. prepare_wine_and_cheese
+     Rooms (2): kitchen, dining_room
+     Objects: 22
+
+ 96. preparing_clothes_for_the_next_day
+     Rooms (2): childs_room, closet
+     Objects: 11
+
+ 97. putting_away_bicycles
+     Rooms (2): garage, garden
+     Objects: 7
+
+ 98. putting_away_purchased_clothes
+     Rooms (2): bedroom, closet
+     Objects: 10
+
+ 99. putting_away_toys
+     Rooms (2): living_room, dining_room
+     Objects: 14
+
+100. putting_backpack_in_car_for_school
+     Rooms (2): bedroom, garden
+     Objects: 8
+
+101. putting_bike_in_garage
+     Rooms (2): garage, garden
+     Objects: 5
+
+102. putting_clean_laundry_away
+     Rooms (2): bedroom, bathroom
+     Objects: 9
+
+103. putting_clothes_into_closet
+     Rooms (2): bedroom, closet
+     Objects: 10
+
+104. putting_food_in_fridge
+     Rooms (2): kitchen, dining_room
+     Objects: 16
+
+105. putting_meal_in_fridge_at_work
+     Rooms (2): private_office, break_room
+     Objects: 7
+
+106. putting_on_tags_car
+     Rooms (2): kitchen, garden
+     Objects: 6
+
+107. putting_out_condiments
+     Rooms (2): kitchen, dining_room
+     Objects: 21
+
+108. putting_towels_in_bathroom
+     Rooms (2): bedroom, bathroom
+     Objects: 6
+
+109. putting_up_Christmas_decorations_inside
+     Rooms (2): living_room, dining_room
+     Objects: 17
+
+110. putting_up_Christmas_decorations_outside
+     Rooms (2): garage, garden
+     Objects: 10
+
+111. putting_up_outdoor_holiday_decorations
+     Rooms (2): living_room, garden
+     Objects: 11
+
+112. putting_wood_in_fireplace
+     Rooms (2): living_room, garden
+     Objects: 5
+
+113. remove_spots_from_linen
+     Rooms (2): living_room, kitchen
+     Objects: 11
+
+114. sending_packages
+     Rooms (2): living_room, garden
+     Objects: 7
+
+115. serving_hors_d_oeuvres
+     Rooms (2): kitchen, dining_room
+     Objects: 22
+
+116. set_up_a_bird_cage
+     Rooms (2): kitchen, dining_room
+     Objects: 11
+
+117. set_up_a_buffet
+     Rooms (2): kitchen, dining_room
+     Objects: 33
+
+118. set_up_a_hot_dog_bar
+     Rooms (2): kitchen, garden
+     Objects: 24
+
+119. setting_table_for_coffee
+     Rooms (2): kitchen, dining_room
+     Objects: 15
+
+120. setting_the_table
+     Rooms (2): kitchen, dining_room
+     Objects: 14
+
+121. setting_up_room_for_a_movie
+     Rooms (2): living_room, kitchen
+     Objects: 13
+
+122. setting_up_room_for_games
+     Rooms (2): childs_room, living_room
+     Objects: 7
+
+123. shampooing_carpet
+     Rooms (2): living_room, kitchen
+     Objects: 14
+
+124. sorting_clothes
+     Rooms (2): bedroom, closet
+     Objects: 9
+
+125. sorting_household_items
+     Rooms (2): bedroom, bathroom
+     Objects: 13
+
+126. sorting_laundry
+     Rooms (2): bedroom, utility_room
+     Objects: 11
+
+127. store_a_fur_coat
+     Rooms (2): bedroom, closet
+     Objects: 6
+
+128. store_batteries
+     Rooms (2): living_room, bathroom
+     Objects: 6
+
+129. taking_trash_outside
+     Rooms (2): living_room, garden
+     Objects: 5
+
+130. tidying_up_wardrobe
+     Rooms (2): bedroom, closet
+     Objects: 10
+
+131. treating_clothes
+     Rooms (2): bedroom, bathroom
+     Objects: 10
+
+132. unloading_shopping_from_car
+     Rooms (2): kitchen, garden
+     Objects: 8
+
+133. unpacking_car_for_trip
+     Rooms (2): living_room, garden
+     Objects: 8
+
+134. unpacking_recreational_vehicle_for_trip
+     Rooms (2): garage, garden
+     Objects: 5
+
+135. vacuuming_vehicles
+     Rooms (2): garage, garden
+     Objects: 5
+
+136. wash_an_infant_car_seat
+     Rooms (2): garage, bathroom
+     Objects: 14
+
+137. wash_delicates_in_the_laundry
+     Rooms (2): bedroom, utility_room
+     Objects: 13
+
+138. washing_floor
+     Rooms (2): bedroom, bathroom
+     Objects: 11
+
+139. watering_indoor_flowers
+     Rooms (2): living_room, kitchen
+     Objects: 9
+

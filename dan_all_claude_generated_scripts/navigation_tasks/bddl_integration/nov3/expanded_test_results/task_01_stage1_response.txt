@@ -1,0 +1,10 @@
+```analysis
+Task type: hierarchical_navigation
+Waypoint order: fixed
+Navigation scale: hierarchical
+Reasoning: The task involves a sequence of actions with a fixed order: first, navigate to the kitchen, then interact with the fridge to collect the bottles, and finally move to the living room to place the bottles on the coffee table. Afterward, ensure the fridge is closed. This requires navigating between rooms (global navigation) and precise actions within the kitchen (local navigation). Therefore, A* is suitable for navigating between rooms, and RRT is appropriate for local navigation within the kitchen to interact with the fridge.
+```
+
+```answer
+ANSWER=['astar', 'rrt']
+```

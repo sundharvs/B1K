@@ -1,0 +1,16 @@
+Task: Changing Dogs Water
+================================================================================
+
+Step-by-Step Instructions:
+--------------------------------------------------------------------------------
+1. Go to the living_room.
+2. Approach the floor1.
+3. Open the floor1.
+4. Grasp the bowl from the floor1.
+5. Approach the floor1.
+6. Place the bowl on top of the floor1.
+
+--------------------------------------------------------------------------------
+Full Description:
+--------------------------------------------------------------------------------
+Go to the living_room. Approach the floor1. Open the floor1. Grasp the bowl from the floor1. Approach the floor1. Place the bowl on top of the floor1.

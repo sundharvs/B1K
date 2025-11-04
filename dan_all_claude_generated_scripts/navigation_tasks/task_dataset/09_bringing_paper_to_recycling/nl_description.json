@@ -1,0 +1,14 @@
+{
+  "task_name": "Bringing Paper To Recycling",
+  "steps": [
+    "Go to the corridor.",
+    "Approach the floor1.",
+    "Open the floor1.",
+    "Grasp 3 papers from the floor1.",
+    "Approach the recycling_bin1.",
+    "Open the recycling_bin1.",
+    "Place the 3 papers inside the recycling_bin1.",
+    "Close the recycling_bin1."
+  ],
+  "description": "Go to the corridor. Approach the floor1. Open the floor1. Grasp 3 papers from the floor1. Approach the recycling_bin1. Open the recycling_bin1. Place the 3 papers inside the recycling_bin1. Close the recycling_bin1."
+}

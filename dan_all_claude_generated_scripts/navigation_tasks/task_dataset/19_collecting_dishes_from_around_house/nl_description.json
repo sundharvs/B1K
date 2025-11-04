@@ -1,0 +1,20 @@
+{
+  "task_name": "Collecting Dishes From Around House",
+  "steps": [
+    "Go to the living_room.",
+    "Approach the coffee_table1.",
+    "Open the coffee_table1.",
+    "Grasp 2 mugs from the coffee_table1.",
+    "Approach the sink1.",
+    "Open the sink1.",
+    "Place the 2 mugs inside the sink1.",
+    "Go to the bedroom.",
+    "Approach the console_table1.",
+    "Open the console_table1.",
+    "Grasp the bowl from the console_table1.",
+    "Approach the sink1.",
+    "Open the sink1.",
+    "Place the bowl inside the sink1."
+  ],
+  "description": "Go to the living_room. Approach the coffee_table1. Open the coffee_table1. Grasp 2 mugs from the coffee_table1. Approach the sink1. Open the sink1. Place the 2 mugs inside the sink1. Go to the bedroom. Approach the console_table1. Open the console_table1. Grasp the bowl from the console_table1. Approach the sink1. Open the sink1. Place the bowl inside the sink1."
+}

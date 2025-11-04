@@ -1,0 +1,14 @@
+{
+  "task_name": "Bringing Glass To Recycling",
+  "steps": [
+    "Go to the kitchen.",
+    "Approach the floor1.",
+    "Open the floor1.",
+    "Grasp the water glass from the floor1.",
+    "Approach the recycling_bin1.",
+    "Open the recycling_bin1.",
+    "Place the water glass inside the recycling_bin1.",
+    "Close the recycling_bin1."
+  ],
+  "description": "Go to the kitchen. Approach the floor1. Open the floor1. Grasp the water glass from the floor1. Approach the recycling_bin1. Open the recycling_bin1. Place the water glass inside the recycling_bin1. Close the recycling_bin1."
+}

@@ -1,0 +1,20 @@
+{
+  "task_name": "Boxing Food After Dinner",
+  "steps": [
+    "Approach the plate3.",
+    "Open the plate3.",
+    "Grasp 3 kabobs from the plate3.",
+    "Approach the tupperware1.",
+    "Open the tupperware1.",
+    "Place the 3 kabobs inside the tupperware1.",
+    "Go to the dining_room.",
+    "Approach the breakfast_table1.",
+    "Open the breakfast_table1.",
+    "Grasp the tupperware from the breakfast_table1.",
+    "Approach the electric_refrigerator1.",
+    "Open the electric_refrigerator1.",
+    "Place the tupperware inside the electric_refrigerator1.",
+    "Close the electric_refrigerator1."
+  ],
+  "description": "Approach the plate3. Open the plate3. Grasp 3 kabobs from the plate3. Approach the tupperware1. Open the tupperware1. Place the 3 kabobs inside the tupperware1. Go to the dining_room. Approach the breakfast_table1. Open the breakfast_table1. Grasp the tupperware from the breakfast_table1. Approach the electric_refrigerator1. Open the electric_refrigerator1. Place the tupperware inside the electric_refrigerator1. Close the electric_refrigerator1."
+}

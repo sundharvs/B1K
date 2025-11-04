@@ -1,0 +1,10 @@
+```analysis
+Task type: hierarchical_navigation
+Waypoint order: fixed
+Navigation scale: hierarchical
+Reasoning: The task involves navigating from the kitchen to the living room, which requires global navigation between rooms, and then performing specific actions within the kitchen (taking bottles out of the fridge) and ensuring the fridge is closed. This suggests a hierarchical approach where A* is used for global navigation between rooms, and RRT is used for local navigation within the kitchen to interact with the fridge and bottles.
+```
+
+```answer
+ANSWER=['astar', 'rrt']
+```

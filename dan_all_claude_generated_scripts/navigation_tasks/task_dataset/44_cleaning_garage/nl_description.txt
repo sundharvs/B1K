@@ -1,0 +1,16 @@
+Task: Cleaning Garage
+================================================================================
+
+Step-by-Step Instructions:
+--------------------------------------------------------------------------------
+1. Go to the garage.
+2. Approach the floor1.
+3. Open the floor1.
+4. Grasp 2 bottles from the floor1.
+5. Approach the table1.
+6. Place the 2 bottles on top of the table1.
+
+--------------------------------------------------------------------------------
+Full Description:
+--------------------------------------------------------------------------------
+Go to the garage. Approach the floor1. Open the floor1. Grasp 2 bottles from the floor1. Approach the table1. Place the 2 bottles on top of the table1.
